@@ -1,0 +1,4 @@
+<group> loop_mode=no_loop volume=-11 ampeg_attack=0.002 ampeg_release=0.33
+<region> lokey=24 hikey=41 pitch_keycenter=36 sample=Bowed Current C2.wav
+<region> lokey=42 hikey=53 pitch_keycenter=48 sample=Bowed Current C3.wav
+<region> lokey=54 hikey=72 pitch_keycenter=60 sample=Bowed Current C4.wav

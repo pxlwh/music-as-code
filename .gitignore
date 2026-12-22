@@ -1,0 +1,17 @@
+# finished audio stays on disk, the repo carries the source
+*.flac
+*.mp3
+*.wav
+!PELAGIC-ABYSSAL/Instruments/*.wav
+
+# render output
+**/Source/release/
+**/Source/build/*
+!**/Source/build/cover.*
+**/Source/master
+*.npy
+*.raw
+*.so
+*.log
+__pycache__/
+.venv/

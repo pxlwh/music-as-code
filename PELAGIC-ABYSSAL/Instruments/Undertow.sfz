@@ -1,0 +1,3 @@
+<group> loop_mode=no_loop volume=-11 ampeg_attack=0.002 ampeg_release=0.33
+<region> lokey=12 hikey=29 pitch_keycenter=24 sample=Undertow C1.wav
+<region> lokey=30 hikey=48 pitch_keycenter=36 sample=Undertow C2.wav

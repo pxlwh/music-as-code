@@ -1,0 +1,14 @@
+<group> loop_mode=one_shot volume=-7
+<region> key=36 sample=Kick.wav
+<region> key=37 sample=Break Kick.wav
+<region> key=38 sample=Snare.wav
+<region> key=39 sample=Clap.wav
+<region> key=40 sample=Rim Snare.wav
+<region> key=41 sample=Tom.wav
+<region> key=42 sample=Closed Hat.wav
+<region> key=43 sample=Wood.wav
+<region> key=44 sample=Open Hat.wav
+<region> key=45 sample=Ghost.wav
+<region> key=46 sample=Ride.wav
+<region> key=47 sample=Crash.wav
+<region> key=48 sample=Bubbles.wav

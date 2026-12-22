@@ -1,0 +1,2 @@
+<group> loop_mode=no_loop volume=-11 ampeg_attack=0.002 ampeg_release=0.33
+<region> lokey=24 hikey=48 pitch_keycenter=36 sample=Bent Resonator C2.wav

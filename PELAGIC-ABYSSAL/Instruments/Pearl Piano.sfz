@@ -1,0 +1,4 @@
+<group> loop_mode=no_loop volume=-11 ampeg_attack=0.002 ampeg_release=0.33
+<region> lokey=36 hikey=53 pitch_keycenter=48 sample=Pearl Piano C3.wav
+<region> lokey=54 hikey=65 pitch_keycenter=60 sample=Pearl Piano C4.wav
+<region> lokey=66 hikey=84 pitch_keycenter=72 sample=Pearl Piano C5.wav

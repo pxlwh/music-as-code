@@ -1,0 +1,2 @@
+<group> loop_mode=no_loop volume=-11 ampeg_attack=0.002 ampeg_release=0.33
+<region> lokey=48 hikey=72 pitch_keycenter=60 sample=Floating Grains C4.wav

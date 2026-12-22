@@ -1,0 +1,17 @@
+# music-as-code
+
+Songs written as code. Each folder is one release, and its `Source` folder holds the score, the instruments, the drums and the mix. Running it renders the finished tracks. Every sound is synthesized, with no recorded samples.
+
+| Release | Tracks | Genre |
+|---|---|---|
+| [DISSOCIATION / DISINTEGRATION](DISSOCIATION-DISINTEGRATION) | 10:40, 11:13 | Atmospheric drum & bass, breakcore |
+| [SACCHARINE / STRYCHNINE](SACCHARINE-STRYCHNINE) | 6:05, 5:59 | Happy hardcore, industrial hardcore |
+| [UPLINK / DOWNLINK](UPLINK-DOWNLINK) | 2:56, 3:04 | Trance and jungle, liquid drum & bass |
+| [PELAGIC / ABYSSAL](PELAGIC-ABYSSAL) | 3:00, 3:00 | Liquid drum & bass, dark ambient jungle |
+| [HALATION](HALATION) | 3:54 | Drum & bass (cover only, source not included yet) |
+
+## Rendering a song
+
+You need Linux, Python 3.12 with NumPy and SciPy, g++ and FFmpeg. Go into a release's `Source` folder and run its script: `render.sh` for DISSOCIATION / DISINTEGRATION, `finish.sh` for the others. The notes in each `Source` folder cover disk space and how to change the music.
+
+The melodies are in plain text, in `score.py` (`music.py` and `motifs.py` for the first two).
