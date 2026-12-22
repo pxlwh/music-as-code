@@ -10,10 +10,11 @@ Songs written as code. Each folder is one release, and its `Source` folder holds
 | [PELAGIC / ABYSSAL](PELAGIC-ABYSSAL) | 3:00, 3:00 | Liquid drum & bass, dark ambient jungle |
 | [no_carrier](no_carrier) | 2:56 | Atmospheric breakcore |
 | [overclock](overclock) | 3:00 | Happy hardcore, hardstyle |
+| [PERIHELION / APHELION](PERIHELION-APHELION) | 3:18, 3:22 | Drum & bass, 2-step |
 | [HALATION](HALATION) | 3:54 | Drum & bass (cover only, source not included yet) |
 
 ## Rendering a song
 
-You need Linux, Python 3.12 with NumPy and SciPy, g++ and FFmpeg. Go into a release's `Source` folder and run its script: `render.sh` for DISSOCIATION / DISINTEGRATION, `finish.sh` for the other EPs, `make` for no_carrier and overclock. The notes in each `Source` folder cover disk space and how to change the music.
+You need Linux, Python 3.12 with NumPy and SciPy, g++ and FFmpeg. Go into a release's `Source` folder and run its script: `render.sh` for DISSOCIATION / DISINTEGRATION and PERIHELION / APHELION, `finish.sh` for the other EPs, `make` for no_carrier and overclock. The notes in each `Source` folder cover disk space and how to change the music.
 
 The melodies are in plain text, in `score.py` (`music.py` and `motifs.py` for the first two).

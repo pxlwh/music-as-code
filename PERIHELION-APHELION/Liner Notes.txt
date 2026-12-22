@@ -1,0 +1,47 @@
+PERIHELION / APHELION
+Two linked instrumental pieces, one orbit. All sound is synthesized by the code in Source.
+
+01   PERIHELION     3:18     156 to 174 BPM, D flat, with the second chorus in E
+02   APHELION       3:22     130.5 to 117 BPM, B flat minor and E flat dorian
+
+
+01 PERIHELION
+
+0:00    A quiet arpeggio in groups of four. It is the last thing you hear in both
+        pieces, and it runs across both joins without stopping.
+0:06    The tune, first time. Its notes get shorter towards the top of the phrase
+        and longer again on the way down.
+1:12    Hammered strings and electric piano repeat every five and every seven
+        sixteenths, so they keep drifting against each other.
+1:41    The same tune in E, a minor third up.
+2:04    Phrases of four bars, then three, two and one, then a bar of near silence
+        at 2:18.
+2:19    Both tunes at once. The second one is an octave lower, in brass and
+        hammered strings.
+2:39    The highest note of the tune, after six bars of climbing bass.
+
+
+02 APHELION          (for the MP3, add 3:17.5)
+
+0:00    The arpeggio has not changed speed. The beat under it has: four of its
+        notes now make one beat, where three did before.
+0:19    The three-note figure that keeps coming back: D flat, C, A flat.
+0:44    The tune from part one upside down, at close to its first speed. It is
+        cut off.
+0:52    The same upside-down tune again, slowly, on a reed sound.
+1:25    The reed almost alone.
+1:56    The heavy section, in half time.
+2:43    The start of the tune the right way up. It stops at 2:51 on a held G,
+        before it reaches the top.
+3:05    Only the arpeggio, some choir and two last sounds.
+
+
+PLAYBACK
+
+Play the two FLACs in order with gapless playback on and crossfade off.
+The end of 02 runs into the start of 01, so the record can loop: set repeat to
+the whole album. Played once, 02 stops in the middle of the pattern.
+The MP3 holds both pieces as one track with chapter marks. For looping, use the
+FLACs, because many players add a short gap when an MP3 repeats.
+
+The FLACs are 24-bit stereo at 48 kHz. The MP3 is 320 kbit/s.
