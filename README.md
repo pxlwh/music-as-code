@@ -2,6 +2,12 @@
 
 Songs written as code. Each folder is one release, and its `Source` folder holds the score, the instruments, the drums and the mix. Running it renders the finished tracks. Every sound is synthesized, with no recorded samples. The spoken lines in overclock come from a speech synthesizer.
 
+## Made with AI
+
+These songs were made by AI models writing code, directed by pax, who chose the ideas, listened, and decided what stayed. ChatGPT wrote the music and code for every release except PERIHELION / APHELION, which was written by Claude. The covers are AI generated too: ChatGPT for the older releases, and Flux 3.1 for no_carrier, overclock and PERIHELION / APHELION.
+
+## Releases
+
 | Release | Tracks | Genre |
 |---|---|---|
 | [DISSOCIATION / DISINTEGRATION](DISSOCIATION-DISINTEGRATION) | 10:40, 11:13 | Atmospheric drum & bass, breakcore |
