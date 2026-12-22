@@ -9,6 +9,8 @@
 **/Source/build/*
 !**/Source/build/cover.*
 **/Source/master
+engine/build/
+**/Remake/build/
 *.npy
 *.raw
 *.so

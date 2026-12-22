@@ -23,4 +23,17 @@ These songs were made by AI models writing code, directed by pax, who chose the 
 
 You need Linux, Python 3.12 with NumPy and SciPy, g++ and FFmpeg. Go into a release's `Source` folder and run its script: `render.sh` for DISSOCIATION / DISINTEGRATION and PERIHELION / APHELION, `finish.sh` for the other EPs, `make` for no_carrier and overclock. The notes in each `Source` folder cover disk space and how to change the music.
 
+overclock also needs an FFmpeg built with libflite, which speaks its voice samples. Check with `ffmpeg -filters | grep flite`. The Arch package does not have it.
+
+## The shared engine
+
+`engine` holds the player, synths, drums and mastering in one place, so a new song only needs its own `song.py`. Edits and fades are written as a section name and a bar. UPLINK / DOWNLINK has been rebuilt on it in `UPLINK-DOWNLINK/Remake`, with the same notes and arrangement:
+
+```
+python engine/render.py UPLINK-DOWNLINK/Remake bright
+python engine/release.py UPLINK-DOWNLINK/Remake bright
+```
+
+`bright` uses the new sounds. `classic` uses the original ones. Claude wrote the engine and the new sounds. The song is still ChatGPT's.
+
 The melodies are in plain text, in `score.py` (`music.py` and `motifs.py` for the first two).
