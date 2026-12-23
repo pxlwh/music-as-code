@@ -18,6 +18,7 @@ These songs were made by AI models writing code, directed by pax, who chose the 
 | [overclock](overclock) | 3:00 | Happy hardcore, hardstyle |
 | [PERIHELION / APHELION](PERIHELION-APHELION) | 3:18, 3:22 | Drum & bass, 2-step |
 | [HALATION](HALATION) | 3:54 | Drum & bass |
+| [SOLSTICE](SOLSTICE) | 3:00 | Jungle |
 
 Each folder also has a spectrogram of every track.
 
@@ -30,8 +31,9 @@ python engine/port.py PELAGIC-ABYSSAL/Remake
 python engine/release.py PELAGIC-ABYSSAL/Remake
 ```
 
-The first command renders the song and the second masters it. The FLACs and spectrograms land in `Remake/build/bright`. This works for every release except two:
+The first command renders the song and the second masters it. The FLACs and spectrograms land in `Remake/build/bright`. This works for every release except three:
 
+- SOLSTICE was written for the engine from the start. Run `python SOLSTICE/Source/song.py`, which does both steps into `SOLSTICE/Source/build`.
 - UPLINK / DOWNLINK was rewritten for the engine, so use `engine/render.py` in place of `engine/port.py`.
 - PERIHELION / APHELION has no `Remake`. The engine's synths and drums came from it, so run `render.sh` in its `Source` folder.
 
@@ -42,6 +44,8 @@ To render a first version, go into its `Source` folder and run `render.sh` for D
 ## The shared engine
 
 `engine` holds the player, synths, drums and mastering in one place. For a new song you only write a `song.py`. Edits and fades are written as a section name and a bar.
+
+`pattern.py` writes rhythms and chopped breaks from short text patterns, and `space.py` is a reverb with its own size, decay and drift. SOLSTICE uses both.
 
 The rebuilt releases keep their own notes, arrangement and edits. Their drums, pianos, basses, pads and most of their leads were replaced. Sounds that belong to one song kept their recipe, such as no_carrier's guitar and phone tones, PELAGIC / ABYSSAL's harp and glass, and overclock's voice. Claude wrote the engine and the new sounds. The songs are still ChatGPT's.
 
