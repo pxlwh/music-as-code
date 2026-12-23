@@ -1,6 +1,6 @@
 # music-as-code
 
-Songs written as code. Each folder is one release, and its `Source` folder holds the score, the instruments, the drums and the mix. Running it renders the finished tracks. Every sound is synthesized, with no recorded samples. The spoken lines in overclock come from a speech synthesizer.
+Songs written as code. Each folder is one release. `Source` holds the score, the arrangement and the first version's sounds. `Remake/song.py` plays that score on a shared engine, which makes the version released here. Every sound is synthesized, with no recorded samples. The spoken lines in overclock come from a speech synthesizer.
 
 ## Made with AI
 
@@ -17,23 +17,32 @@ These songs were made by AI models writing code, directed by pax, who chose the 
 | [no_carrier](no_carrier) | 2:56 | Atmospheric breakcore |
 | [overclock](overclock) | 3:00 | Happy hardcore, hardstyle |
 | [PERIHELION / APHELION](PERIHELION-APHELION) | 3:18, 3:22 | Drum & bass, 2-step |
-| [HALATION](HALATION) | 3:54 | Drum & bass (cover only, source not included yet) |
+| [HALATION](HALATION) | 3:54 | Drum & bass |
+
+Each folder also has a spectrogram of every track.
 
 ## Rendering a song
 
-You need Linux, Python 3.12 with NumPy and SciPy, g++ and FFmpeg. Go into a release's `Source` folder and run its script: `render.sh` for DISSOCIATION / DISINTEGRATION and PERIHELION / APHELION, `finish.sh` for the other EPs, `make` for no_carrier and overclock. The notes in each `Source` folder cover disk space and how to change the music.
+You need Linux, Python 3.12 with NumPy, SciPy and Matplotlib, g++ and FFmpeg. From the top folder:
 
-overclock also needs an FFmpeg built with libflite, which speaks its voice samples. Check with `ffmpeg -filters | grep flite`. The Arch package does not have it.
+```
+python engine/port.py PELAGIC-ABYSSAL/Remake
+python engine/release.py PELAGIC-ABYSSAL/Remake
+```
+
+The first command renders the song and the second masters it. The FLACs and spectrograms land in `Remake/build/bright`. This works for every release except two:
+
+- UPLINK / DOWNLINK was rewritten for the engine, so use `engine/render.py` in place of `engine/port.py`.
+- PERIHELION / APHELION has no `Remake`. The engine's synths and drums came from it, so run `render.sh` in its `Source` folder.
+
+overclock's voice needs Flite: either the `flite` command (set `FLITE` to its path if it isn't installed) or an FFmpeg built with libflite.
+
+To render a first version, go into its `Source` folder and run `render.sh` for DISSOCIATION / DISINTEGRATION and HALATION, `finish.sh` for the other EPs, or `make` for no_carrier and overclock. That version of overclock needs the FFmpeg with libflite.
 
 ## The shared engine
 
-`engine` holds the player, synths, drums and mastering in one place, so a new song only needs its own `song.py`. Edits and fades are written as a section name and a bar. UPLINK / DOWNLINK has been rebuilt on it in `UPLINK-DOWNLINK/Remake`, with the same notes and arrangement:
+`engine` holds the player, synths, drums and mastering in one place. For a new song you only write a `song.py`. Edits and fades are written as a section name and a bar.
 
-```
-python engine/render.py UPLINK-DOWNLINK/Remake bright
-python engine/release.py UPLINK-DOWNLINK/Remake bright
-```
+The rebuilt releases keep their own notes, arrangement and edits. Their drums, pianos, basses, pads and most of their leads were replaced. Sounds that belong to one song kept their recipe, such as no_carrier's guitar and phone tones, PELAGIC / ABYSSAL's harp and glass, and overclock's voice. Claude wrote the engine and the new sounds. The songs are still ChatGPT's.
 
-`bright` uses the new sounds. `classic` uses the original ones. Claude wrote the engine and the new sounds. The song is still ChatGPT's.
-
-The melodies are in plain text, in `score.py` (`music.py` and `motifs.py` for the first two).
+The melodies are in plain text in each `Source` folder, mostly in `score.py`. For DISSOCIATION / DISINTEGRATION and SACCHARINE / STRYCHNINE they are in `music.py` and `motifs.py`, and for HALATION in `song.py`.

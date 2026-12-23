@@ -30,9 +30,9 @@ def _cents(c, n, R, drift): return np.asarray(c, float)[:, None] + drift * wande
 
 
 @cache(None)
-def _light(n, mode, touch, take):
+def _light(n, mode, touch, take, sec):
     R = rn("light", n, mode, touch, take); f0 = float(hz(n))
-    t = tm({"p": 1.6, "s": .72, "l": 1.52, "v": 1.56, "w": 2.33, "u": 1.62, "h": 2.2}[mode]); N = len(t); key = (f0 / 523) ** .4
+    t = tm(sec or {"p": 1.6, "s": .72, "l": 1.52, "v": 1.56, "w": 2.33, "u": 1.62, "h": 2.2}[mode]); N = len(t); key = (f0 / 523) ** .4
     if mode in "lv":                                                      # the voice that carries the tunes
         soft = mode == "v"
         vib = ease((t - .13) / .3) * sin(phase(5.5 + .4 * up(wander(R, N, 1.2)[0], N)))
@@ -75,7 +75,7 @@ def _light(n, mode, touch, take):
     return x.astype("f4")
 
 
-def light(n, mode, touch=0): return _fit(_light(n, mode, touch, _take(n, mode)), mode, n)
+def light(n, mode, touch=0, sec=None): return _fit(_light(n, mode, touch, _take(n, mode), sec), mode, n)
 
 
 @cache(None)
@@ -159,11 +159,11 @@ KIND = {"K": "B", "k": "B", "S": "R", "R": "R", "f": "R", "s": "r", "g": "g", "d
 
 
 @cache(None)
-def _stroke(take, index):
-    new = [KIND.get(c, "h") for c in drums.PERF[take]["play"]]; want = OLD[index]
+def _stroke(take, index, old):
+    new = [KIND.get(c, "h") for c in drums.PERF[take]["play"]]; want = old[index]
     same = [i for i, c in enumerate(new) if c == want] or [i for i, c in enumerate(new) if c in "Rr"]
-    return same[OLD[:index].count(want) % len(same)]
+    return same[old[:index].count(want) % len(same)]
 
 
-def piece(take, index, pitch, back=False):
-    return _fit(drums.chop(take, _stroke(take, index), 4500 / S, pitch, bool(back)), f"take{take}", 60)
+def piece(take, index, pitch, back=False, old=OLD):
+    return _fit(drums.chop(take, _stroke(take, index, old), 4500 / S, pitch, bool(back)), f"take{take}", 60)

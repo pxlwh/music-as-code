@@ -17,6 +17,7 @@ double KNEE[2] = {.62, .62};        // where the soft clip starts, full scale is
 double CROSS = 6;                   // seconds each side of a join to change settings
 double WIDTH = 1.1;                // of the sides above 150 Hz
 bool LOOP = false;
+double FLOOR = .003;                // power under the average where levelling stops lifting, so fades stay fades
 struct Tone { double hz, q, db1, db2; };
 vector<Tone> TONE;
 
@@ -37,6 +38,7 @@ struct Biquad {
 
 long N, M, SPLIT;
 double blend(long i) {                                     // 0 in I, 1 in II, on the loop
+  if (SPLIT >= N) return 0;                                // a single track
   double t = LOOP ? double((i - PAD + N) % N) / S : double(i - PAD) / S, a = double(SPLIT) / S, b = double(N) / S;
   auto up = [](double x) { x = min(1., max(0., x)); return .5 - .5 * cos(M_PI * x); };
   double w = up((t - a + CROSS) / (2 * CROSS));
@@ -146,6 +148,7 @@ int main(int argc, char** argv) {
     else if (key == "width") cfg >> WIDTH;
     else if (key == "cross") cfg >> CROSS;
     else if (key == "loop") cfg >> LOOP;
+    else if (key == "floor") { double d; cfg >> d; FLOOR = pow(10, d / 10); }
     else if (key == "tone") { Tone t; cfg >> t.hz >> t.q >> t.db1 >> t.db2; TONE.push_back(t); }
     else { fprintf(stderr, "unknown setting %s\n", key.c_str()); return 2; }
   }
@@ -186,7 +189,7 @@ int main(int argc, char** argv) {
     double p = 0, n = 0;
     for (long k = max(0L, j - 24); k <= min(B - 1, j + 24); k++) { double c = 25 - labs(k - j); p += c * power[k]; n += c; }
     double c = w[min(M - 1, j * BLOCK)], amount = LEVELLING[0] + (LEVELLING[1] - LEVELLING[0]) * c;
-    gain[j] = pow(max(p / n, all * .003) / all, -amount / 2);
+    gain[j] = pow(max(p / n, all * FLOOR) / all, -amount / 2);
   }
   for (long i = 0; i < M; i++) {
     long j = i / BLOCK; double t = double(i % BLOCK) / BLOCK, g = gain[j] * (1 - t) + gain[j + 1] * t;
@@ -196,7 +199,8 @@ int main(int argc, char** argv) {
   // drive each part into the knee and limiter until it measures as asked
   double db[2], now[2], most = 1, tp = 0, ceiling = top;
   db[0] = target[0] - loudness(l, r, PAD, PAD + SPLIT);
-  db[1] = target[1] - loudness(l, r, PAD + SPLIT, PAD + N);
+  const bool two = SPLIT < N;
+  db[1] = two ? target[1] - loudness(l, r, PAD + SPLIT, PAD + N) : db[0];
   Signal x(M), y(M);
   for (int pass = 0; pass < 9; pass++) {
     for (long i = 0; i < M; i++) {
@@ -207,14 +211,15 @@ int main(int argc, char** argv) {
     Signal pk(M, 0.f);
     peaks.scan(x, pk); peaks.scan(y, pk);
     tp = *max_element(pk.begin() + PAD, pk.end() - PAD);
-    now[0] = loudness(x, y, PAD, PAD + SPLIT); now[1] = loudness(x, y, PAD + SPLIT, PAD + N);
+    now[0] = loudness(x, y, PAD, PAD + SPLIT); now[1] = two ? loudness(x, y, PAD + SPLIT, PAD + N) : target[1];
     double miss[2] = {target[0] - now[0], target[1] - now[1]};
     if (max(fabs(miss[0]), fabs(miss[1])) < .05 && tp <= top * 1.001) break;
     if (tp > top) ceiling *= top / tp * .9995;
     if (pass < 8) for (int p = 0; p < 2; p++) db[p] += min(3., miss[p] * 1.15);
   }
-  printf("I %.2f LUFS (%+.1f dB)  II %.2f LUFS (%+.1f dB)  true peak %.2f dB  most limiting %.1f dB\n",
-         now[0], db[0], now[1], db[1], 20 * log10(tp), 20 * log10(most));
+  printf("I %.2f LUFS (%+.1f dB)  ", now[0], db[0]);
+  if (two) printf("II %.2f LUFS (%+.1f dB)  ", now[1], db[1]);
+  printf("true peak %.2f dB  most limiting %.1f dB\n", 20 * log10(tp), 20 * log10(most));
   for (long i = 0; i < N; i++) { raw[2 * i] = x[PAD + i]; raw[2 * i + 1] = y[PAD + i]; }
   f = fopen(argv[2], "wb");
   if (!f || fwrite(raw.data(), 8, N, f) != size_t(N)) return 2;

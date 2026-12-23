@@ -33,6 +33,7 @@ def join(song, out):
     a[:576] *= ramp(576)
     assert np.isfinite(a).all()
     a.tofile(out / "premaster.raw")
+    np.savetxt(out / "edges.txt", [0, form.split(), form.length], "%d")
 
 
 if __name__ == "__main__":
