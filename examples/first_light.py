@@ -139,7 +139,7 @@ def air():
 
 
 #            level rank send duck low cut
-SET = dict(drums=(0, 1, .05, 0, 30), voice=(-2.5, 1, .22, .1, 180), lead=(-7.5, 2, .2, .1, 160), bass=(-3.5, 2, .03, .55, 30), low=(-6, 3, 0, .8, 25), guitar=(-5, 2, .2, .1, 75), piano=(-6, 3, .22, .2, 90),
+SET = dict(drums=(0, 1, .05, 0, 30), voice=(-2.5, 1, .22, .1, 180), lead=(-7.5, 2, .2, .1, 160), bass=(-2., 2, .03, .5, 30, 3., 1.), low=(-5, 3, 0, .75, 25, 3., 1.), guitar=(-5, 2, .2, .1, 75), piano=(-6, 3, .22, .2, 90),
            organ=(-9.5, 4, .12, .45, 180), vibes=(-10, 3, .35, .1, 250), pad=(-14, 5, .3, .5, 220), air=(-11, 3, .25, 0, 30))
 def one(name):
     p = globals()[name](); return name, p.a, p.log, KEYS
@@ -151,4 +151,4 @@ if __name__ == "__main__":
     ps = []
     for n in SET: q = N(); q.name, q.log = n, got[n][1]; ps.append(q)
     print("clashes:", clashes(ps, .3) or "none")
-    mix({n: Track(got[n][0], *s[:4], s[4]) for n, s in SET.items()}, OUT / "First Light", got["drums"][2], -10.5, dict(seconds=1.7, size=.7, bass=.8, air=.6, lo=250, hi=9000), seconds=BARS * 4 * T, title="First Light", tail=5.5, sections=[(n, a * 4 * T, min(z * 4 * T, BARS * 4 * T + 4)) for n, a, z in FORM])
+    mix({n: Track(got[n][0], *s) for n, s in SET.items()}, OUT / "First Light", got["drums"][2], -10.5, dict(seconds=1.7, size=.7, bass=.8, air=.6, lo=250, hi=9000), seconds=BARS * 4 * T, title="First Light", tail=5.5, sections=[(n, a * 4 * T, min(z * 4 * T, BARS * 4 * T + 4)) for n, a, z in FORM])

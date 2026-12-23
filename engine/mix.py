@@ -3,7 +3,8 @@
     mix({"lead": Track(audio, level=-2, rank=1, send=.2, duck=.2), ...}, kicks=[(sec, amount)], lufs=-11, out="path/name", title="...")
 level: how loud the part is at its loudest, in dB against the others. rank: 1 is what you should hear first; every part steps
 aside, only in the bands and moments where something of a lower number is sounding, by at most `give` dB. duck: how far it dips
-under each kick. send: how much goes to the room.
+under each kick. send: how much goes to the room. body: for a bass, how many dB its 90 to 300 Hz should sit under its own
+bottom octave; 3 is thick, None leaves it alone.
 """
 import subprocess as sp, sys
 from dataclasses import dataclass
@@ -11,7 +12,7 @@ from pathlib import Path
 import numpy as np
 from scipy import signal as ss
 from space import space
-from voices import S, ease, hp, loud, tm
+from voices import S, bp, ease, hp, loud, lp, tm
 
 HERE = Path(__file__).resolve().parent; W, H = 2048, 512
 EDGE = np.r_[0, np.geomspace(90, 16000, 22), 24001]
@@ -19,7 +20,16 @@ EDGE = np.r_[0, np.geomspace(90, 16000, 22), 24001]
 
 @dataclass
 class Track:
-    a: np.ndarray; level: float = 0.; rank: int = 2; send: float = .15; duck: float = 0.; low: float = 0.; give: float = 5.
+    a: np.ndarray; level: float = 0.; rank: int = 2; send: float = .15; duck: float = 0.; low: float = 0.; give: float = 5.; body: float | None = None
+
+
+def meat(x, gap=3.):
+    """Fill the hole between a sub and its buzz. The low note alone is driven hard, so it grows the second to seventh overtones
+    you hear as weight, and they follow its loudness exactly. Only ever adds, and keeps everything it adds in the middle."""
+    m = lp(hp(x.mean(1), 28, 2), 105, 4); e = np.sqrt(lp(m ** 2, 14, 1).clip(0)) + 1e-9; on = e / (e + .02 * e.max())
+    y = ss.resample_poly(np.tanh(3.4 * ss.resample_poly(m / e * on, 2, 1) / 1.4 + .9), 1, 2)[:len(m)]; y = lp(hp(y, 82, 3), 330, 2) * e
+    have = bp(x.mean(1), 90, 300, 2); loudest = e > .3 * e.max(); r = lambda z: float((z[loudest] ** 2).mean()); want = r(lp(x.mean(1), 90, 4)) * 10 ** (-gap / 10)
+    return (x + y[:, None] * np.sqrt(max(0., want - r(have)) / (r(bp(y, 90, 300, 2)) + 1e-12))).astype("f4")
 
 
 def _bands(P): f = np.arange(P.shape[0]) * S / W; return np.stack([P[(f >= a) & (f < b)].sum(0) for a, b in zip(EDGE, EDGE[1:])])
@@ -44,7 +54,7 @@ def mix(tracks, out, kicks=(), lufs=-11., room=None, glue=.12, seconds=None, tit
     n = round(seconds * S); N = n + round(tail * S); pump = np.zeros(N + S, "f4"); t = tm(.19); dip = ease(t / .004) * (.5 + .5 * np.cos(np.pi * np.clip((t - .035) / .155, 0, 1)))
     for sec, g in kicks: i = max(0, round(sec * S) - 150); w = pump[i:i + len(t)]; np.maximum(w, dip[:len(w)] * g, out=w)
     for k, u in tracks.items():
-        a = np.zeros((N, 2), "f4"); m = min(N, len(u.a)); a[:m] = u.a[:m]; a = hp(a, u.low or 25, 2); u.a = (a * 10 ** ((u.level - 18 - loud(a, 3)) / 20)).astype("f4")
+        a = np.zeros((N, 2), "f4"); m = min(N, len(u.a)); a[:m] = u.a[:m]; a = hp(a, u.low or 25, 2); a = a if u.body is None else meat(a, u.body); u.a = (a * 10 ** ((u.level - 18 - loud(a, 3)) / 20)).astype("f4")
     gave = carve(tracks); dry = np.zeros((N, 2)); wet = np.zeros((N, 2)); cut = 1 - pump[:N, None]
     for k, u in tracks.items(): u.a = u.a * (1 - u.duck * (1 - cut)); dry += u.a; wet += u.send * u.a
     wet = space(wet.astype("f4"), **{**dict(seconds=1.9, size=.8, pre=.018), **(room or {})})[:N]; x = dry + wet * (1 - .35 * pump[:N, None]); x[-S:] *= np.linspace(1, 0, S)[:, None] ** 2

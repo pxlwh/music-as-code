@@ -19,6 +19,7 @@ These songs were made by AI models writing code, directed by pax, who chose the 
 | [PERIHELION / APHELION](PERIHELION-APHELION) | 3:18, 3:22 | Drum & bass, 2-step |
 | [HALATION](HALATION) | 3:54 | Drum & bass |
 | [SOLSTICE](SOLSTICE) | 3:00 | Jungle |
+| [FIREFLY / WILDFIRE](FIREFLY-WILDFIRE) | 3:00, 3:00 | Atmospheric drum & bass, jungle |
 
 Each folder also has a spectrogram of every track.
 
