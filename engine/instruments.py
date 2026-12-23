@@ -246,3 +246,84 @@ def _polygon(q, T, go, var, f0):
     """A square, triangle (var 1) or star (var 2), corners sharpening with velocity."""
     k = [4, 3, 5][var]; c = np.pi / k; r = np.cos(c) / np.cos((q % (2 * c)) - c); r = 1 + go * 1.3 * (r - 1) if var < 2 else .75 + .7 * go * (r - .9) * 3; return r * np.cos(q), r * np.sin(q)
 rose, gear, knot, polygon = (_shape(f) for f in (_rose, _gear, _knot, _polygon))
+
+# --- LIMINAL / SUBLIMINAL ----------------------------------------------------
+def concourse(m, d, v, var, R):
+    """Tape upright. Sympathetic string pairs drift against an off-centre capstan."""
+    t=tm(d+.98); f=float(hz(m))
+    depth=[1.,1.7,.46][var]
+    u=phase(f*2**((depth*(4.4*sin(t*.69+R.random())+1.15*sin(5.97*t+R.random())))/1200))/f
+    # Felt contact excites the unisons and soundboard at once.
+    strike=tap(len(t),R,1.1-.67*v,.018,.008,f)
+    partials=wire(f,R,.131,2.75*(240/f)**.38,.116,(2050+3800*v)*[1,.64,1.26][var],
+                  1.8e-5+f*1.9e-7,(-3.1,0,2.2),(-.66,0,.60))
+    y=bank(strike,*partials)
+    y=n_(y+.26*bp(y,228,460)+.12*bp(y,1110,1940))
+    x=np.stack([np.interp(u,t,w) for w in y.T],1)
+    q=f*u
+    x+=pan((.61*sin(q)+.137*sin(2.0006*q)+.08*sin(q*3.002))*np.exp(-t*(.67+f*.0014)),0)
+    x+=.044*bp(noise(R,len(t),2),360,3000)*np.exp(-t[:,None]/.021)
+    x=lp(np.tanh(1.43*x),6200)
+    return hp(x,52)*off(t,d,.23)*ease(t[:,None]/.0027)
+
+def skylight(m,d,v,var,R):
+    """Side-blown flute. Pressure drives the edge tone, air jet and overblown octave."""
+    f=float(hz(m)); t=tm(d+.29); n=len(t)
+    trem=sin(t*R.uniform(4.87,5.45)+R.random())*ease((t-.085)/.275)
+    jet=bp(noise(R,n),460,7650)
+    pressure=ease(t/[.049,.09,.026][var])*(.86+.048*trem+.07*sin(t*.74+R.random()))
+    p=phase(hz(m+[.113,.172,.082][var]*trem-[.35,1.08,.12][var]*np.exp(-t/.046)+.048*jet))
+    bright=(.13+.33*v**2)*[1,.61,1.62][var]
+    pipe=sin(p+.008*jet)+bright*(.68*sin(2*p-.06)+.28*sin(3*p+.1)+.088*sin(4*p))*pressure**2
+    breath=move(jet,np.full(n,f*1.015),10,1)*.26+.034*jet
+    x=pressure*pipe+breath*(.79+2.4*np.exp(-t/.048))
+    side=hp(.064*sin(p+.22)*sin(.69*t)+.025*bp(noise(R,n),1400,5900),600)
+    return np.stack([x+side,x-side],1)*off(t,d,.062)*ease(t[:,None]/.013)
+
+def directory(m,d,v,var,R):
+    """A bell struck through a pair of ceiling speakers."""
+    t=tm(d+1.42);f=float(hz(m))
+    p=f*t+.045*sin(.94*t+R.random())
+    x=sin(p+.054*np.exp(-3.1*t)*sin(2.005*p))+.33*sin(1.002*p)*np.exp(-t*.62)
+    x+=(.14+.12*var)*sin(3.013*p+.04)*np.exp(-t*5)
+    x=x*np.exp(-t*[1.7,1.17,2.45][var])*ease(t/.007)
+    y=.75*pan(x,0)+.3*pan(np.interp(t-.037,t,x,left=0),.79)+.19*pan(np.interp(t-.078,t,x,left=0),-.76)
+    return bp(np.tanh(y*1.52),260,4240)*off(t,d,.38)
+
+def _mouth(p,d,t,v,r,R):
+    # Sweep two resonators in opposite directions, passing the crossover twice.
+    x=sin(2*p+.44*r*sin(3*p+.153*sin(p)))+.54*sin(3*p+.22*sin(2*p))
+    x+=.32*sin(6*p+.46*r*sin(2*p))+.15*sin(11*p+.17*sin(4*p))
+    a=over(x,lambda a:np.tanh(a*3.73+.28),2)
+    x=move(a,241+907*r**2,4.9,1)+.53*move(a,2490-1290*r,5,1)+.19*a
+    return hp(over(x,lambda y:np.tanh(2.4*y+.29*np.sin(6*y)),2),122,3)
+
+def mandible(m,d,v,var,R):
+    """FM growl. Three jaw envelopes, asymmetric drive and independent sub."""
+    t=tm(d+.08); u=clip(t/d); f=float(hz(m)); spin=R.uniform(.96,1.07)
+    r=[.5-.49*np.cos(2*np.pi*u**.78),.13+.86*ease(u*2.4)*ease((1-u)*6),
+       .48+.45*sin(2.27*u+.18)][var]
+    r=clip(r+.086*sin(6*t*spin))
+    p=f*t+.025*sin(t*.94+R.random())-.06*np.exp(-t/.014)
+    mono=_mouth(p,d,t,v,r,R)
+    side=hp(move(sin(5.02*p+.48*sin(p*4.015)),740+3670*r,2.9,1),470)
+    z=sin(p)+.19*sin(2*p-.07)+.19*sin(3*p)*(.5+.49*r)
+    x=z+(.59+.46*r)*mono
+    return np.stack([x+.175*side,x-.175*side],1)*off(t,d,.014,.026)*ease(t[:,None]/.0048)
+
+def shear(m,d,v,var,R):
+    """Moving comb bass. Detuned saws, wavefolding and a pair of travelling notches."""
+    t=tm(d+.093);u=clip(t/d);q=hz(m)*t+.017*sin(t*1.36+R.random())
+    a=R.uniform(0,1);w=[.5+.49*sin(.8*u+.155),ease(u**.58),.5+.46*sin(u*3.18+.69)][var]
+    def ramp(x):return 2*(x-np.floor(x)) -1
+    x=lp(ramp(2*q+t*.88+a)+ramp(2*q-t*1.13)+.47*ramp(3*q+.03*sin(3*t)),6120)
+    x=over(x,lambda z:np.tanh(1.7*z+1.16*np.sin(4.36*z)),2)
+    z=x-.87*np.interp(t-.00112-.00338*w,t,x,left=0)
+    z=move(z,510+4040*w**2,1.49)
+    z+=move(z,288+713*(1-w),4,1)
+    z=hp(over(z,lambda a:np.tanh(a*2.7),2),136,3)
+    lo=sin(q)+.22*sin(2*q)+.145*sin(3*q)
+    side=.27*hp(np.interp(t-.014-.0018*sin(2.77*t),t,z,left=0),588)
+    x=lo+.72*z
+    return np.stack([x+side,x-side],1)*off(t,d,.016,.034)*ease(t[:,None]/.005)
+

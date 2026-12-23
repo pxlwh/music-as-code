@@ -12,6 +12,11 @@ from instruments import S, np, ss, hz
 AIM = -15.                                                            # LUFS of a one second note at full velocity
 # name: family, lowest and highest good note, what it is for
 BANK = {
+ "skylight": ("held",57,88,"breath and jet flute"),
+ "directory": ("struck",60,94,"mall bell through ceiling speakers"),
+ "concourse": ("keys",36,91,"worn tape upright"),
+ "mandible": ("bass",26,48,"dual resonator FM growl"),
+ "shear": ("bass",26,48,"folded comb Reese"),
  "lead_sun": ("lead", 55, 91, "bright singing saw, opens on long notes"), "lead_far": ("lead", 50, 88, "reedy, distant, breath in it"), "lean": ("lead", 50, 86, "the EP's growling singer"),
  "pulse_lead": ("lead", 50, 91, "hollow lead that never sits still"), "chop": ("lead", 52, 84, "cut-up vocal syllables, short"), "carrier": ("lead", 48, 91, "short nasal chirp"),
  "felt": ("keys", 33, 96, "soft piano"), "tine": ("keys", 36, 96, "electric piano, barks when hit"), "drawbar": ("keys", 36, 91, "warm organ in a turning speaker"),

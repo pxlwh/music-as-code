@@ -21,3 +21,6 @@ print.wav
 *.mid
 **/Source/render/
 **/Source/stems/
+
+# 70 MB of samples, made by Source/library.py
+LIMINAL-SUBLIMINAL/Instruments/
