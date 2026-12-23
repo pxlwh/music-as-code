@@ -1,8 +1,8 @@
 # Writing a song with this engine
 
-Read `examples/first_light.py` first. It is a whole song: score, players, mix. Copy its shape.
+Read `FIRST LIGHT/Source/song.py` first. It is a whole song: score, players, mix. Copy its shape.
 
-- **Running:** Python 3.12 with NumPy, SciPy and Matplotlib, plus g++ and FFmpeg. `python examples/first_light.py` writes to `engine/build/first_light`.
+- **Running:** Python 3.12 with NumPy, SciPy and Matplotlib, plus g++ and FFmpeg. `python "FIRST LIGHT/Source/song.py"` writes to `FIRST LIGHT/Source/build`.
 - **Released songs:** never change a released song's folder.
 - **Sounds:** `python engine/bank.py list` prints all 48 with their range and use. `note(name, midi, seconds, vel, var, take)`; every sound is equally loud at full velocity. Drums are `kit.hit(name, var)` and cut-up breaks are `pattern.breaks`.
 - **Playing:** `play.Part` turns `(beat, midi, beats)` into a performance: `tune`, `chord` (strummed), `sing`. `lean` is ms behind the beat, `swing` .5 is straight.

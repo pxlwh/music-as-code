@@ -21,6 +21,7 @@ These songs were made by AI models writing code, directed by pax, who chose the 
 | [SOLSTICE](SOLSTICE) | 3:00 | Jungle |
 | [FIREFLY / WILDFIRE](FIREFLY-WILDFIRE) | 3:00, 3:00 | Atmospheric drum & bass, jungle |
 | [DIE CAST](DIE%20CAST) | 1:24 | Industrial hardstyle |
+| [FIRST LIGHT](FIRST%20LIGHT) | 1:33 | 2-step |
 
 Each folder also has a spectrogram of every track.
 
@@ -33,10 +34,10 @@ python engine/port.py PELAGIC-ABYSSAL/Remake
 python engine/release.py PELAGIC-ABYSSAL/Remake
 ```
 
-The first command renders the song and the second masters it. The FLACs and spectrograms land in `Remake/build/bright`. This works for every release except five:
+The first command renders the song and the second masters it. The FLACs and spectrograms land in `Remake/build/bright`. This works for every release except six:
 
 - SOLSTICE was written for the engine from the start. Run `python SOLSTICE/Source/song.py`, which does both steps into `SOLSTICE/Source/build`.
-- DIE CAST works the same way: `python "DIE CAST/Source/song.py"`.
+- DIE CAST and FIRST LIGHT work the same way, for example `python "DIE CAST/Source/song.py"`.
 - FIREFLY / WILDFIRE renders with `render.sh` in its `Source` folder.
 - UPLINK / DOWNLINK was rewritten for the engine, so use `engine/render.py` in place of `engine/port.py`.
 - PERIHELION / APHELION has no `Remake`. The engine's synths and drums came from it, so run `render.sh` in its `Source` folder.

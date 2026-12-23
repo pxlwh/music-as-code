@@ -1,6 +1,6 @@
-"""Test piece for the bank, the players and the mixer. 132 BPM two-step, E minor, 48 bars and a last chord."""
+"""FIRST LIGHT. 132 BPM two-step, E minor, 48 bars and a last chord."""
 import sys; from pathlib import Path
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "engine")); sys.dont_write_bytecode = True
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "engine")); sys.dont_write_bytecode = True
 from concurrent.futures import ProcessPoolExecutor
 import numpy as np
 import kit
@@ -8,7 +8,7 @@ from play import Part, clashes
 from mix import Track, mix
 from pattern import rng
 from voices import S, bp, ease, sin, tm
-BPM, BARS = 132, 48; OUT = Path(__file__).resolve().parents[1] / "engine/build/first_light"; T = 60 / BPM; SW = .575
+BPM, BARS = 132, 48; OUT = Path(__file__).resolve().parent / "build"; T = 60 / BPM; SW = .575
 FORM = [("guitar", 0, 8), ("groove", 8, 16), ("hook", 16, 24), ("break", 24, 32), ("hook 2", 32, 44), ("end", 44, 49)]
 P = lambda name, **k: Part(BPM, BARS * 4 + 4, name, swing=SW, **k)
 # ---- score. steps are sixteenths
@@ -151,4 +151,4 @@ if __name__ == "__main__":
     ps = []
     for n in SET: q = N(); q.name, q.log = n, got[n][1]; ps.append(q)
     print("clashes:", clashes(ps, .3) or "none")
-    mix({n: Track(got[n][0], *s) for n, s in SET.items()}, OUT / "First Light", got["drums"][2], -10.5, dict(seconds=1.7, size=.7, bass=.8, air=.6, lo=250, hi=9000), seconds=BARS * 4 * T, title="First Light", tail=5.5, sections=[(n, a * 4 * T, min(z * 4 * T, BARS * 4 * T + 4)) for n, a, z in FORM])
+    mix({n: Track(got[n][0], *s) for n, s in SET.items()}, OUT / "FIRST LIGHT", got["drums"][2], -10.5, dict(seconds=1.7, size=.7, bass=.8, air=.6, lo=250, hi=9000), seconds=BARS * 4 * T, title="FIRST LIGHT", tail=5.5, sections=[(n, a * 4 * T, min(z * 4 * T, BARS * 4 * T + 4)) for n, a, z in FORM])
