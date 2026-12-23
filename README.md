@@ -26,6 +26,7 @@ These songs were made by AI models writing code, directed by pax, who chose the 
 | [BABY BLUESCREEN](BABY%20BLUESCREEN) | 1:29 | Hyperpop, plugg, breakcore, happy hardcore |
 | [ROOT ACCESS](ROOT%20ACCESS) | 1:25 | Bass house with rap |
 | [SAFE MODE](SAFE%20MODE) | 3:00 | Slow ballad into breakcore |
+| [CONTINUE?](CONTINUE) | 3:02 | Jumpstyle, hardstyle and breakcore with punk vocals |
 
 Each folder also has a spectrogram of every track.
 
@@ -38,16 +39,16 @@ python engine/port.py PELAGIC-ABYSSAL/Remake
 python engine/release.py PELAGIC-ABYSSAL/Remake
 ```
 
-The first command renders the song and the second masters it. The FLACs and spectrograms land in `Remake/build/bright`. This works for every release except ten:
+The first command renders the song and the second masters it. The FLACs and spectrograms land in `Remake/build/bright`. This works for every release except eleven:
 
 - SOLSTICE was written for the engine from the start. Run `python SOLSTICE/Source/song.py`, which does both steps into `SOLSTICE/Source/build`.
 - DIE CAST and FIRST LIGHT work the same way, for example `python "DIE CAST/Source/song.py"`.
-- So do BABY BLUESCREEN, ROOT ACCESS and SAFE MODE, but the released songs are sung by Nori, whose voice is private and not in this repo. The source sings the same notes and words with a stand-in robot voice made from Flite (see below).
+- So do BABY BLUESCREEN, ROOT ACCESS, SAFE MODE and CONTINUE?, but the released songs are sung by Nori, whose voice is private and not in this repo. The source sings the same notes and words with a stand-in robot voice made from Flite (see below).
 - FIREFLY / WILDFIRE and LIMINAL / SUBLIMINAL render with the `render.sh` in their own folder. `python LIMINAL-SUBLIMINAL/Source/library.py` also turns the five instruments made for that EP into sampler files (SFZ and WAV).
 - UPLINK / DOWNLINK was rewritten for the engine, so use `engine/render.py` in place of `engine/port.py`.
 - PERIHELION / APHELION has no `Remake`. The engine's synths and drums came from it, so run `render.sh` in its `Source` folder.
 
-The voices in overclock, BABY BLUESCREEN, ROOT ACCESS and SAFE MODE need Flite. All but overclock use the `flite` command. overclock takes either the `flite` command (for all of them, set `FLITE` to its path if it isn't installed) or an FFmpeg built with libflite.
+The voices in overclock, BABY BLUESCREEN, ROOT ACCESS, SAFE MODE and CONTINUE? need Flite. All but overclock use the `flite` command. overclock takes either the `flite` command (for all of them, set `FLITE` to its path if it isn't installed) or an FFmpeg built with libflite.
 
 To render a first version, go into its `Source` folder and run `render.sh` for DISSOCIATION / DISINTEGRATION and HALATION, `finish.sh` for the other EPs, or `make` for no_carrier and overclock. That version of overclock needs the FFmpeg with libflite.
 
