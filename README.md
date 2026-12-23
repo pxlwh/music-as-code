@@ -1,6 +1,6 @@
 # music-as-code
 
-Songs written as code. Each folder is one release. `Source` holds the score, the arrangement and the first version's sounds. `Remake/song.py` plays that score on a shared engine, which makes the version released here. Every sound is synthesized, with no recorded samples. The spoken lines in overclock come from a speech synthesizer.
+Songs written as code. Each folder is one release. `Source` holds the score, the arrangement and the first version's sounds. `Remake/song.py` plays that score on a shared engine, which makes the version released here. Every sound is synthesized, with no recorded samples. Some newer instruments are synthesized from measurements of real ones, taken from [VSCO 2 CE](https://github.com/sgossner/VSCO-2-CE) (public domain) and the [University of Iowa Musical Instrument Samples](https://theremin.music.uiowa.edu/MIS.html). The spoken lines in overclock come from a speech synthesizer.
 
 ## Made with AI
 
