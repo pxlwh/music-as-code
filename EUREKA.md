@@ -28,6 +28,12 @@ Small discoveries that fixed something at once. One entry each: what was wrong, 
 
 ## Sound
 
+**Metal guitars need real takes and soft endings.** 2026_12_24, HENSHIN / MOTTO. Coded strings through a good amp still sounded like a handheld game. What fixed it: real strings that never repeat a take twice in a row, notes that sink away over 45 to 110 ms where they used to stop in 10, a gate that closes slowly, and one small room around the whole band.
+
+**A chug is a chord, not a note.** 2026_12_24, HENSHIN. Single low notes in drop A sounded like a bass playing the riff. Power chords, a higher tuning, guitars cut below 100 Hz and a quieter bass made it a guitar.
+
+**Stop the band before the breakdown.** 2026_12_24, MOTTO. Two bars of almost nothing with one sweet line in them make the next hit feel twice as heavy.
+
 **A pipe needs one breath for the whole phrase.** 2026_12_23, KITSUNE. A reed pipe sounded electronic because every note started again and then stood still. Making the phrase in one go fixed it: the pitch slides between notes, each overtone wavers by itself, and the air is heard. See `breath` in `KITSUNE/Source/shrine.py`.
 
 **Thin bass is a hole at 90 to 160 Hz.** 2026_12_22, DIE CAST. The sub was loud and the buzz was loud, with nothing between them. Filling that band is what makes a bass meaty. It is the `body` setting on a mixer `Track`.

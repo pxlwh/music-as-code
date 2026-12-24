@@ -1,6 +1,6 @@
 # music-as-code
 
-Songs written as code. Each folder is one release. `Source` holds the score, the arrangement and the first version's sounds. `Remake/song.py` plays that score on a shared engine, which makes the version released here. Every sound is synthesized, with no recorded samples. Some newer instruments are synthesized from measurements of real ones, taken from [VSCO 2 CE](https://github.com/sgossner/VSCO-2-CE) (public domain) and the [University of Iowa Musical Instrument Samples](https://theremin.music.uiowa.edu/MIS.html). The spoken lines in overclock come from a speech synthesizer.
+Songs written as code. Each folder is one release. `Source` holds the score, the arrangement and the first version's sounds. `Remake/song.py` plays that score on a shared engine, which makes the version released here. Every sound is synthesized, with no recorded samples, except in HENSHIN / MOTTO, which plays real guitar strings and drums (see [Recordings](#recordings)). Some newer instruments are synthesized from measurements of real ones, taken from [VSCO 2 CE](https://github.com/sgossner/VSCO-2-CE) (public domain) and the [University of Iowa Musical Instrument Samples](https://theremin.music.uiowa.edu/MIS.html). The spoken lines in overclock come from a speech synthesizer.
 
 **Listen on SoundCloud:** [pxlwh](https://soundcloud.com/pxlwh) for pax's songs, [noriai](https://soundcloud.com/noriai) for the ones Nori sings.
 
@@ -33,6 +33,7 @@ These songs were made by AI models writing code, directed by pax, who chose the 
 | [BITE](BITE) | 3:55 | Dubstep |
 | [TXTING](TXTING) | 3:58 | Atmospheric drum & bass |
 | [KITSUNE](KITSUNE) | 3:20, 3:20 | Breakcore with Japanese shrine music, one version in Japanese and one in English |
+| [HENSHIN / MOTTO](HENSHIN-MOTTO) | 2:54, 3:04 | Metal in Japanese and English |
 
 Each folder also has a spectrogram of every track.
 
@@ -45,18 +46,29 @@ python engine/port.py PELAGIC-ABYSSAL/Remake
 python engine/release.py PELAGIC-ABYSSAL/Remake
 ```
 
-The first command renders the song and the second masters it. The FLACs and spectrograms land in `Remake/build/bright`. This works for every release except fourteen:
+The first command renders the song and the second masters it. The FLACs and spectrograms land in `Remake/build/bright`. This works for every release except fifteen:
 
 - SOLSTICE was written for the engine from the start. Run `python SOLSTICE/Source/song.py`, which does both steps into `SOLSTICE/Source/build`.
 - DIE CAST and FIRST LIGHT work the same way, for example `python "DIE CAST/Source/song.py"`.
-- So do BABY BLUESCREEN, ROOT ACCESS, SAFE MODE, CONTINUE?, HOT PINK KNIFE, BITE, TXTING and KITSUNE, but the released songs are sung by Nori, whose voice is private and not in this repo. The source sings the same notes and words with a stand-in robot voice made from Flite (see below).
+- So do BABY BLUESCREEN, ROOT ACCESS, SAFE MODE, CONTINUE?, HOT PINK KNIFE, BITE, TXTING, KITSUNE and HENSHIN / MOTTO (`henshin.py` and `motto.py`), but the released songs are sung by Nori, whose voice is private and not in this repo. The source sings the same notes and words with a stand-in robot voice made from Flite (see below).
 - FIREFLY / WILDFIRE and LIMINAL / SUBLIMINAL render with the `render.sh` in their own folder. `python LIMINAL-SUBLIMINAL/Source/library.py` also turns the five instruments made for that EP into sampler files (SFZ and WAV).
 - UPLINK / DOWNLINK was rewritten for the engine, so use `engine/render.py` in place of `engine/port.py`.
 - PERIHELION / APHELION has no `Remake`. The engine's synths and drums came from it, so run `render.sh` in its `Source` folder.
 
-The voices in overclock, BABY BLUESCREEN, ROOT ACCESS, SAFE MODE, CONTINUE?, HOT PINK KNIFE, BITE, TXTING and KITSUNE need Flite. All but overclock use the `flite` command. overclock takes either the `flite` command (for all of them, set `FLITE` to its path if it isn't installed) or an FFmpeg built with libflite.
+The voices in overclock, BABY BLUESCREEN, ROOT ACCESS, SAFE MODE, CONTINUE?, HOT PINK KNIFE, BITE, TXTING, KITSUNE and HENSHIN / MOTTO need Flite. All but overclock use the `flite` command. overclock takes either the `flite` command (for all of them, set `FLITE` to its path if it isn't installed) or an FFmpeg built with libflite.
 
 To render a first version, go into its `Source` folder and run `render.sh` for DISSOCIATION / DISINTEGRATION and HALATION, `finish.sh` for the other EPs, or `make` for no_carrier and overclock. That version of overclock needs the FFmpeg with libflite.
+
+## Recordings
+
+HENSHIN / MOTTO is the one release that uses recordings. They are not in this repo. `HENSHIN-MOTTO/Source/sounds.py` downloads them (240 MB) from their own pages the first time you render, and checks each file.
+
+- Guitar strings: [Electric Guitar FSBS direct](https://github.com/freepats/electric-guitar-FSBS-direct) by FreePats, CC0
+- Drums: [MuldjordKit](https://github.com/freepats/muldjordkit) by Lars Muldjord, FreePats version, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), equalized and driven here. Drum samples provided by [DrumGizmo.org](https://drumgizmo.org)
+- Guitar amps: [Neural Amp Modeler captures](https://github.com/pelennor2170/NAM_models) by Helga B and Tim R, GPL 3.0
+- Guitar speaker: [cabinet measurements](https://freesound.org/people/jesterdyne/packs/34071/) by jesterdyne, CC0
+
+The bass, the kick and snare layered into the kit, the third pair of guitars and the room are still code.
 
 ## The shared engine
 

@@ -1,0 +1,1022 @@
+{
+"amps/5150boost.nam": [
+"https://raw.githubusercontent.com/pelennor2170/NAM_models/944ca6718581c60cc5365586d2f378d740e181f3/Helga%20B%205150%20BlockLetter%20-%20Boosted.nam",
+"572fa9707c2b1cfea0178eaffc0cda65c36c40b0f1c5bd51d3cff2d245231260"
+],
+"amps/6505red.nam": [
+"https://raw.githubusercontent.com/pelennor2170/NAM_models/944ca6718581c60cc5365586d2f378d740e181f3/Helga%20B%206505%2B%20Red%20ch%20-%20MXR%20Drive.nam",
+"59c378ad4592a618e9d36391411c07c04291f3f09cb017c521ecce9edde395bd"
+],
+"amps/jsx.nam": [
+"https://raw.githubusercontent.com/pelennor2170/NAM_models/944ca6718581c60cc5365586d2f378d740e181f3/Helga%20B%20JSX%20Ultra%20-%20OD808.nam",
+"1713278507d039306585bef8c549a8bcab071771324039a369b4502d4b0e6713"
+],
+"amps/5152ts.nam": [
+"https://raw.githubusercontent.com/pelennor2170/NAM_models/944ca6718581c60cc5365586d2f378d740e181f3/Tim%20R%205152%20Lead%20%2B%20TS9.nam",
+"ce37bae1ac7c7175e1f8e4949518f4422f16e7200adbb050705b6d6a812e8d7b"
+],
+"speaker/even.mp3": [
+"https://cdn.freesound.org/previews/616/616702_867203-hq.mp3",
+"cb56ba8bb57fd40f35035279a6a3f4bfc408adddea65dd7ff9855595b59433ac"
+],
+"speaker/brutal.mp3": [
+"https://cdn.freesound.org/previews/616/616704_867203-hq.mp3",
+"35da23659db1b6a2d389f0ea4bb3ca1d7cb6722cc7d46395281ffb27794897d5"
+],
+"speaker/godmode.mp3": [
+"https://cdn.freesound.org/previews/618/618897_867203-hq.mp3",
+"7b3762cb75e3bd07ec44828639cc45294311fd5c26a8523ea0ca0d4525c5e6af"
+],
+"guitar/bridge_A#5_s6_01.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/A%235_s6_01.wav",
+"ee077c36d510163c81a22bb6ac3bb94c819bff28eddd5e7dde1a1d1297846487"
+],
+"guitar/bridge_A#5_s6_02.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/A%235_s6_02.wav",
+"fcd2c58790f6d5aed1ef841c45144690ccd3e04ac612fbcf6887d96e148d6924"
+],
+"guitar/bridge_A#5_s6_03.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/A%235_s6_03.wav",
+"5d605b69a06306313e214d8988ef5192ea3e7c7c5134d42d2d1dd36645b9d5be"
+],
+"guitar/bridge_A#5_s6_04.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/A%235_s6_04.wav",
+"c160cb46313b7493492560a2eb86aa1346832aa71ab6fb8ea2a677e1a2e9f3d7"
+],
+"guitar/bridge_A2_s2_01.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/A2_s2_01.wav",
+"666ef32a1551c5ed2e7438b94dbce5d140101d5273e1c5680e0f1b335cdb7389"
+],
+"guitar/bridge_A2_s2_02.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/A2_s2_02.wav",
+"c7f74449e66dce039c2538e80e3c339e224c752fba4dd340b7ba2624c4d68ed4"
+],
+"guitar/bridge_A2_s2_03.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/A2_s2_03.wav",
+"9487f74714c2698ac966b190157fde2afd6d6b7b8f50c31dad7b62682bdee751"
+],
+"guitar/bridge_A2_s2_04.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/A2_s2_04.wav",
+"7d3170611264de30df84d735399810a77c78e1ddec47bb4da85cdbb9c512b4a1"
+],
+"guitar/bridge_B3_s5_01.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/B3_s5_01.wav",
+"8ee6f8b186d2c5a4b632a5f618ac69ee63b5cddfda9281e279da9d2e7558113c"
+],
+"guitar/bridge_B3_s5_02.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/B3_s5_02.wav",
+"db32eb9e83d10da8ec37a172af23ae2da08c4b32c846b4398082c6f9097bd464"
+],
+"guitar/bridge_B3_s5_03.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/B3_s5_03.wav",
+"4168bec56da73f3c5d8264359bf8fb00dcb4d22184d461814e1693514cc9d0b6"
+],
+"guitar/bridge_B3_s5_04.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/B3_s5_04.wav",
+"92010eae1126e2c2e06775a95d0427c511d37232b1f4b5cdee217e4b6a78b01c"
+],
+"guitar/bridge_B4_s6_01.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/B4_s6_01.wav",
+"2ba1e36205a101dac1c5e1a1aa02d96c90539ff11c59b97c4ed5b28d2c1ad6b7"
+],
+"guitar/bridge_B4_s6_02.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/B4_s6_02.wav",
+"bbe4dfae55e75b1ef796f90cf22d6c54154ef1feec23f9cbe99796392d381b04"
+],
+"guitar/bridge_B4_s6_03.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/B4_s6_03.wav",
+"12248389fd9c1d45033e9de87ee3e2bd574e29f5d43bc30316f21edf6835756c"
+],
+"guitar/bridge_B4_s6_04.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/B4_s6_04.wav",
+"33f90f1ed867dcc86110d60acff6003aabf02c767aec5a3d7e955fba47af8d52"
+],
+"guitar/bridge_C#4_s5_01.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/C%234_s5_01.wav",
+"fc41f7a956e5548dc6ce0989ed38e2899798cbf649f2d99d51067c2879f806c2"
+],
+"guitar/bridge_C#4_s5_02.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/C%234_s5_02.wav",
+"55a225d89299337486e368d27b2f768224baf5b03ec392d2cc4cf9e96d29f92e"
+],
+"guitar/bridge_C#4_s5_03.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/C%234_s5_03.wav",
+"9273890c38539e798cf40cd3ec4545273aa5eb367cfd7f8eb70f0916132b3680"
+],
+"guitar/bridge_C#4_s5_04.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/C%234_s5_04.wav",
+"2a45cbee5e3efbf7ca6fd82184b27bc4fd696c97f0effcb87f4a65ba89b7f7f9"
+],
+"guitar/bridge_C#6_s6_01.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/C%236_s6_01.wav",
+"a6675a703979109cd4e673208cd5980853c30a462007fa818710b09053cd352e"
+],
+"guitar/bridge_C#6_s6_02.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/C%236_s6_02.wav",
+"c92f17f9a7c0ce5d08345c0bcd5440bd881ee41f41096fbf10462b7ca51dcf10"
+],
+"guitar/bridge_C#6_s6_03.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/C%236_s6_03.wav",
+"b0289c0a05b907ba04e3eea7e4c6df60980e0336490ada4a3f3b414c79f7c37e"
+],
+"guitar/bridge_C#6_s6_04.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/C%236_s6_04.wav",
+"5e23b2d4b5e32b447ba3c09bd6816ad577ccba9786392d08202abb5e7bf5b880"
+],
+"guitar/bridge_C2_s1_01.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/C2_s1_01.wav",
+"36096e9cb34cf882d1d81ab4724dfd1883003fbfdef6e3b383076db835539b0b"
+],
+"guitar/bridge_C2_s1_02.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/C2_s1_02.wav",
+"e3a3368df18d839af285731f650bf6db647c049e4b3446bf63019a4cf2d5bc69"
+],
+"guitar/bridge_C2_s1_03.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/C2_s1_03.wav",
+"0a2ccd254e6dca969423466141ad68cba5c7aa99954c582b0e88cf8895e880fd"
+],
+"guitar/bridge_C2_s1_04.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/C2_s1_04.wav",
+"a2d46cdec1a90a1210bb1d95038bdbca822b3f5f4233130a61285fe25eae4e33"
+],
+"guitar/bridge_C3_s2_01.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/C3_s2_01.wav",
+"c0f786c29b7194484047cb4aae5d731106ddd812b7a43e983ceba7542545182b"
+],
+"guitar/bridge_C3_s2_02.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/C3_s2_02.wav",
+"7b36943173c0ebf90461066e6a023f0e052de2efaf1d397dce08f7323d0ca0cc"
+],
+"guitar/bridge_C3_s2_03.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/C3_s2_03.wav",
+"487515a8dc442c64decefd76a1ae28171cb9fb80d53f6413a331ac5648563df5"
+],
+"guitar/bridge_C3_s2_04.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/C3_s2_04.wav",
+"93a7e0e6c46fa63a1fe52c236ed9c49731ccde180813e70301549ac2683fe0f1"
+],
+"guitar/bridge_C5_s6_01.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/C5_s6_01.wav",
+"105edba76fae0f4b454f986a9832429ddbc7307ae00995db7bf5157cf86fe97b"
+],
+"guitar/bridge_C5_s6_02.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/C5_s6_02.wav",
+"982599f1ac72ca1c898f9f06b6eece03a905eba552a1834c8d72aa3ab619ec4b"
+],
+"guitar/bridge_C5_s6_03.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/C5_s6_03.wav",
+"fbce69551113accca2476ab0e4dd51c3c19ecc3dc8aa22fc7c3c3ec5760ccbd0"
+],
+"guitar/bridge_C5_s6_04.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/C5_s6_04.wav",
+"5d095749faf30619b221de46a869572414f77922cc782db8df06b54e0844aeda"
+],
+"guitar/bridge_D3_s3_01.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/D3_s3_01.wav",
+"ae780af2885babf7e8e7235659a7235beac7d696f9ea1c9b026d116acc13dc52"
+],
+"guitar/bridge_D3_s3_02.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/D3_s3_02.wav",
+"d3dabcbf1d5de42849ca88fa7f5ec16dfe2e50d68bab579794bbe2707f096b5b"
+],
+"guitar/bridge_D3_s3_03.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/D3_s3_03.wav",
+"f10a1d5957d7eae0ef80233bdce512ca5696ae5fc61a61c0546286fb97e50a85"
+],
+"guitar/bridge_D3_s3_04.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/D3_s3_04.wav",
+"a68e0aef22468daf961f692e79de69c932a84a2f2d689ca85ed30e37093897f4"
+],
+"guitar/bridge_D5_s6_01.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/D5_s6_01.wav",
+"fc6fca2046e891fa8e3d56e80b50e24c6cac68aa273a8197f7be1e920ed1b322"
+],
+"guitar/bridge_D5_s6_02.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/D5_s6_02.wav",
+"6d48dde760a68c54562a1fc020d3b163647e8f85a5586b3265bac3a3860a10b5"
+],
+"guitar/bridge_D5_s6_03.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/D5_s6_03.wav",
+"522cdfb051aee0fb77b688ca37f946c3dc320a6f0e421f493760c873f57961a6"
+],
+"guitar/bridge_E2_s1_01.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/E2_s1_01.wav",
+"be2f50fb2c4cee7c76a91dbfa979de1ff1cd28de25d0900d83d52aed746b857a"
+],
+"guitar/bridge_E2_s1_02.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/E2_s1_02.wav",
+"a614a37585d221c10a5ff830aac8049e06405c95345d3d883c5ac636f4a458b9"
+],
+"guitar/bridge_E2_s1_03.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/E2_s1_03.wav",
+"42bf6dae4f84a2d9ad975700f51b530fc3422e581746701c1b8693b9dd158938"
+],
+"guitar/bridge_E2_s1_04.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/E2_s1_04.wav",
+"6a27ad9f084fbf155f7ce1936f2c566d8e33f7fec6c6f5a6572a7a89f1c97a34"
+],
+"guitar/bridge_E3_s3_01.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/E3_s3_01.wav",
+"b6f1b57a2328b46a5e6deab1f645e4cecc0a7b27f58134b494a79897cd3d6236"
+],
+"guitar/bridge_E3_s3_02.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/E3_s3_02.wav",
+"ff37c56ea8e17d3a24ea93ed15a9581d5465ae96f722343f4dde65ad795c545d"
+],
+"guitar/bridge_E3_s3_03.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/E3_s3_03.wav",
+"b6465b1b658d021b8b0bb833883e0c5bb7d39b921e56a434938de6e9fdc9eb78"
+],
+"guitar/bridge_E3_s3_04.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/E3_s3_04.wav",
+"117a29fb4b9b2c8817d85aebd0bb0fb600171d0dedc1b511f83c7bfb9ffd5386"
+],
+"guitar/bridge_E4_s6_01.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/E4_s6_01.wav",
+"6ab9e836bdbe9245cc1c61f6e17db8b1db4d201e93ceeb5d6349ffba5ed7bb64"
+],
+"guitar/bridge_E4_s6_02.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/E4_s6_02.wav",
+"205e20e6f1794798c0de39944566bb4f21d50da0dcd27c5e1532fb36ca590f88"
+],
+"guitar/bridge_E4_s6_03.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/E4_s6_03.wav",
+"555a884d59d50d916ea935ca791b29846801b4bc8516f3ade8766c53b1a2fe47"
+],
+"guitar/bridge_E4_s6_04.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/E4_s6_04.wav",
+"5bf40f62915de021fa0bb38852120f07ea82b291fd8017b14522961921e928fe"
+],
+"guitar/bridge_F2_s1_01.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/F2_s1_01.wav",
+"8b4bfa4e33b4cb5ba1c052256120e72ac464075cde3061096281a47d4e36ed95"
+],
+"guitar/bridge_F2_s1_02.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/F2_s1_02.wav",
+"d8b2378cec7e67ebebc8cd1a4c60aca53c1b2c8bd1b6ca3ee730ed52fb7f4abf"
+],
+"guitar/bridge_F2_s1_03.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/F2_s1_03.wav",
+"345cd6c4e9aa7eea3c2c55fa2b6cccf4f095f45253c1fa3fe39262bc68f1d071"
+],
+"guitar/bridge_F2_s1_04.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/F2_s1_04.wav",
+"6e36ef5b2582d4aa5957cfc49ed3d335a14e467c5fffbd5dd6702ed54bd43a95"
+],
+"guitar/bridge_F5_s6_01.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/F5_s6_01.wav",
+"5461c985e690621219889871b5297f3b54b1007734e6234d0d3db3eaf72c3d71"
+],
+"guitar/bridge_F5_s6_02.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/F5_s6_02.wav",
+"d72300f6b0ec96cf96e1563185a3aa2c15a83d88b35277317621f801b47ebffc"
+],
+"guitar/bridge_F5_s6_03.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/F5_s6_03.wav",
+"a770b09c97e646e8c844809761d930b4f3acca7c6f372ec026d63d2a7c5d6739"
+],
+"guitar/bridge_F5_s6_04.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/F5_s6_04.wav",
+"74753d965734092672acca436970a525472ae8e3a18801718b4fcb663efe9fa3"
+],
+"guitar/bridge_G#5_s6_01.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/G%235_s6_01.wav",
+"45d4840bbcfc37f960011ca6970c2a7ce17f288ce9fe2cf0c22336e8efd61912"
+],
+"guitar/bridge_G#5_s6_02.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/G%235_s6_02.wav",
+"f89b167ed0e60bdf33d0e47669f87db35c3435419f1ef058122d37ee03506b74"
+],
+"guitar/bridge_G#5_s6_03.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/G%235_s6_03.wav",
+"123cb37f6ebb158cd2a287d43c3b5b2cddbfb8fac04a649dfa3a6ead4b86a4b1"
+],
+"guitar/bridge_G#5_s6_04.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/G%235_s6_04.wav",
+"4033b17704292202518df45ea7a6b5dc9f50aabb35ecf25d9228b7c3b90f27c3"
+],
+"guitar/bridge_G3_s4_01.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/G3_s4_01.wav",
+"71da2122a7b7eb2d151026dd5adf6e186c9998f4c0f2808c1c688a2e21e9e636"
+],
+"guitar/bridge_G3_s4_02.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/G3_s4_02.wav",
+"ed26b4b44a33df435cc0b966db8fba9179f606e5e75c93ecf7929f508d436105"
+],
+"guitar/bridge_G3_s4_03.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/G3_s4_03.wav",
+"bde796d8a5ab38f784f79f3a23d0f4e50eeae50ce7bc9d7f6ba4ccfbb28129ba"
+],
+"guitar/bridge_G3_s4_04.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/G3_s4_04.wav",
+"9666aa78b23d2ff83d506bf7895aa09bcb10e8a5c334171569a5e2e455b47600"
+],
+"guitar/bridge_G4_s6_01.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/G4_s6_01.wav",
+"359a1a58c68293221e1eeeb4b7eb44feba10abc016edc97c6af1fc2c5eab419d"
+],
+"guitar/bridge_G4_s6_02.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/G4_s6_02.wav",
+"7619b963e8903f9aac815f4f2a1f99c5fedc2e3e97654474bb4378728c01307a"
+],
+"guitar/bridge_G4_s6_03.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/G4_s6_03.wav",
+"fbedda2c2ae78ef9a6452c14c15b7318bb7ebc2075d49da21925ad18d39958f2"
+],
+"guitar/bridge_G4_s6_04.wav": [
+"https://raw.githubusercontent.com/freepats/electric-guitar-FSBS-direct/4c1d54601836c3e1a262b0bb0f3dea0c0a881ad3/samples/bridge/G4_s6_04.wav",
+"0231105ed29b218d923492de7a986cbac1942c9f867c76b73bf2fa7aa8e39975"
+],
+"kit/China_1-China.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/China/1-China.flac",
+"e04ef1b745785fef9b67ccae7a30ddb6a71152992ef21158131fcedf03c4e814"
+],
+"kit/China_10-China.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/China/10-China.flac",
+"d86a94f8b5c9fb7f0f96e181643b19f36183d9a92c4f7c11f10c5170d764caf5"
+],
+"kit/China_11-China.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/China/11-China.flac",
+"bf01d7614b87810109675a92c6233a882bf4fa66aa5ef8eb16b608de13aed3f5"
+],
+"kit/China_12-China.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/China/12-China.flac",
+"93105c31ae511888f55bf460b9d1abf36bbfe9d144b5632ee3e87bce98f5ac18"
+],
+"kit/China_2-China.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/China/2-China.flac",
+"3faf1b96a8ee5ca0f37d1963825e90f15641318bb7da78c3898a4e003cf799c2"
+],
+"kit/China_3-China.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/China/3-China.flac",
+"faf37aaa2ab56022d93b0f0be78ffe4fcec9ddcd05181d75ccd144e7fb60d5bc"
+],
+"kit/China_4-China.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/China/4-China.flac",
+"774a38de693381f3e282dc2cbe058d31cee016700b256b8f029f83d83ba4b87b"
+],
+"kit/China_5-China.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/China/5-China.flac",
+"0a15d85a39ac6eea95f802a8eb8ac37e205598ad9859034ecfced659ad8566c7"
+],
+"kit/China_6-China.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/China/6-China.flac",
+"d39fa28901ff13cb984990838d2a7be22b350ea1e466e29b67a1f584b6ba2de1"
+],
+"kit/China_7-China.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/China/7-China.flac",
+"7b47fc4c25cf84e2a54e77052b0c761e38314950c17ce707cf5fb4ac1b00910d"
+],
+"kit/China_8-China.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/China/8-China.flac",
+"e76b5f2434a0145da56120139115d4e5f87f44938f3ba89515ac47476f154305"
+],
+"kit/China_9-China.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/China/9-China.flac",
+"3f2a55eaffe9fcab05b87cd56cb4b03d72d1383f1d31a0ba593e78c51b1e9c98"
+],
+"kit/CrashL_1-CrashL.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/CrashL/1-CrashL.flac",
+"13c6e46082304b496042ad3d47e5acef0cb1cdfdcfce2d1d1757546f681f7fa6"
+],
+"kit/CrashL_2-CrashL.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/CrashL/2-CrashL.flac",
+"6eb70bfbbf2c1650981be5a5bb0296518c33284e2955b22df91707836d6c165b"
+],
+"kit/CrashL_3-CrashL.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/CrashL/3-CrashL.flac",
+"dc34bb22aea48961fe7e4b0b7167d1cc353914ea0efaf02aafadd015c857b1b4"
+],
+"kit/CrashL_4-CrashL.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/CrashL/4-CrashL.flac",
+"38fdf0721fd992fb403a6bd32965f3a6572c876d8958bbe2825b6a427a89f634"
+],
+"kit/CrashL_5-CrashL.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/CrashL/5-CrashL.flac",
+"71bfaa234e317688f9652a5c12e33c20865a96c37d8b2ab11c9b2b3f7148fda1"
+],
+"kit/CrashL_6-CrashL.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/CrashL/6-CrashL.flac",
+"f9c93a727946ed00d8fb7e03b3043891674234ac0bd73c8123caa0d47cd3c018"
+],
+"kit/CrashL_7-CrashL.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/CrashL/7-CrashL.flac",
+"1ce3983358fa6db68963f79e06196e0f1d14dbd5190131ddde33ea63b856b528"
+],
+"kit/CrashL_8-CrashL.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/CrashL/8-CrashL.flac",
+"4d21d2060adac88b54710567af82f9e6824f3df7c85fe01d3f285b27b4738ca4"
+],
+"kit/CrashL_9-CrashL.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/CrashL/9-CrashL.flac",
+"d07b2121f1b6a19c7cbeeeab97d1c52d51438e59f6d9dd3c18ac0389e3315299"
+],
+"kit/HihatOpen_10-HihatOpen.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/HihatOpen/10-HihatOpen.flac",
+"ba041a9179d0d7daac3991c7f58ef85834d6fc34092366e1c508499d458251e5"
+],
+"kit/HihatOpen_11-HihatOpen.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/HihatOpen/11-HihatOpen.flac",
+"e9765f4d3253d510d2ee4a1f63af2946cff7e629553c06954ea4b8c9c4637f0d"
+],
+"kit/HihatOpen_12-HihatOpen.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/HihatOpen/12-HihatOpen.flac",
+"4b76dbc635e035a0d688f39073f2c93307c6145772ef2932a8e608b40dfd9ac9"
+],
+"kit/HihatOpen_13-HihatOpen.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/HihatOpen/13-HihatOpen.flac",
+"47eeeb0198aaeade5e14cf59dd210cc0519894140113d50a2daf3272ff9ad872"
+],
+"kit/HihatOpen_14-HihatOpen.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/HihatOpen/14-HihatOpen.flac",
+"6bf034b83275d70ff7044c7b130d39a9d82e9aa89134fad3548e8b5a6666d3cc"
+],
+"kit/HihatOpen_15-HihatOpen.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/HihatOpen/15-HihatOpen.flac",
+"d9acfc9662aa1d4b92e413c77a6a2a5eb753e652430f79275adae353e7da7082"
+],
+"kit/HihatOpen_16-HihatOpen.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/HihatOpen/16-HihatOpen.flac",
+"09244d2ea05d501b3f9b99e53093bccdab861eac09d327b2fdea62c65a08bcb9"
+],
+"kit/HihatOpen_17-HihatOpen.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/HihatOpen/17-HihatOpen.flac",
+"40342800cdfb7eb3960ba55febcb3e4e7cb93479f087c6c3e3f17c3b6b1df676"
+],
+"kit/HihatOpen_18-HihatOpen.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/HihatOpen/18-HihatOpen.flac",
+"210a542aab29a16d646a47adfd9c42fe957064551f4e52f75a300d6fe3cb2cb4"
+],
+"kit/HihatOpen_19-HihatOpen.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/HihatOpen/19-HihatOpen.flac",
+"23af31c4739179d0adaeba037d09da3f6a800472d3f1fdc5185665458ffe4390"
+],
+"kit/HihatOpen_2-HihatOpen.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/HihatOpen/2-HihatOpen.flac",
+"c73472ea70ba499885b95a3067243f7b2a296bae30a66e89459d57f388873b2b"
+],
+"kit/HihatOpen_20-HihatOpen.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/HihatOpen/20-HihatOpen.flac",
+"157a9c2c2e85fe54a4c8d84ff188da4835e39a9dd7435366dc3316559e39643a"
+],
+"kit/HihatOpen_21-HihatOpen.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/HihatOpen/21-HihatOpen.flac",
+"3a3cbe2f78cd819ec7f57ea4bb7832d387ce2a3ac3422deb106e049c8ead71f2"
+],
+"kit/HihatOpen_22-HihatOpen.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/HihatOpen/22-HihatOpen.flac",
+"6da4608f930db6bd6a7abe25233b01f2e1b6de29cc1c4fd25d14ea8636515695"
+],
+"kit/HihatOpen_23-HihatOpen.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/HihatOpen/23-HihatOpen.flac",
+"6ff853fc50ef753efedb1088d6088b4893fdfa327d0cac95a90c7f4e167d4e38"
+],
+"kit/HihatOpen_24-HihatOpen.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/HihatOpen/24-HihatOpen.flac",
+"6fccf55de23da2b1529726dcc745db26eb7006f3bda98c130b46cb100b7b5dba"
+],
+"kit/HihatOpen_25-HihatOpen.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/HihatOpen/25-HihatOpen.flac",
+"a2d3f25a3b1496b03a476fd8041735ec093ea2ab61ca599a74a79abd1310175c"
+],
+"kit/HihatOpen_26-HihatOpen.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/HihatOpen/26-HihatOpen.flac",
+"37fba115714318aa7285e3c53ceaaae23ac891a936e862e917b1c6f8395afc19"
+],
+"kit/HihatOpen_27-HihatOpen.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/HihatOpen/27-HihatOpen.flac",
+"57b6a3632496a25610201d6e155d5cde59c3b1e7be3103132e184bef90eb51f1"
+],
+"kit/HihatOpen_28-HihatOpen.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/HihatOpen/28-HihatOpen.flac",
+"5376478b56c8a3b0dd1d4975b801e28ec8daf898be665b4fb85b79bb69580872"
+],
+"kit/HihatOpen_29-HihatOpen.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/HihatOpen/29-HihatOpen.flac",
+"fbba50f3b45e4fa316e5365541e2953bc817a1e89417f8bee8e649b02d2967c3"
+],
+"kit/HihatOpen_3-HihatOpen.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/HihatOpen/3-HihatOpen.flac",
+"f3379e21788b3fe7e630b4f757f67304bd0decaae33dd6f4bc4976d136615246"
+],
+"kit/HihatOpen_30-HihatOpen.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/HihatOpen/30-HihatOpen.flac",
+"c2413c2daebfa596d7ce4b9e788a5894a5ed605b82beaaf93ff1caaeffbe9240"
+],
+"kit/HihatOpen_4-HihatOpen.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/HihatOpen/4-HihatOpen.flac",
+"906407e4e849f62181df45ecb442d93ad2532187a00a25145955b82bbd039250"
+],
+"kit/HihatOpen_5-HihatOpen.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/HihatOpen/5-HihatOpen.flac",
+"3c6f0208445c3286e6582a981ce4098a9242134c62d37f0b84cd7cdfb175bcc6"
+],
+"kit/HihatOpen_6-HihatOpen.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/HihatOpen/6-HihatOpen.flac",
+"54de9f56a43cc26aad19bf609ea40f9f992b9aafdb221d2d541f2b82311f5be4"
+],
+"kit/HihatOpen_7-HihatOpen.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/HihatOpen/7-HihatOpen.flac",
+"868035c074ccefc660a5954534e54c4e1af93ff7dc20a67880b79592f7e053df"
+],
+"kit/HihatOpen_8-HihatOpen.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/HihatOpen/8-HihatOpen.flac",
+"5e835073c9271e44570543ea0b08a0e97d43fa15930f6e95b64a967864d1dd67"
+],
+"kit/HihatOpen_9-HihatOpen.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/HihatOpen/9-HihatOpen.flac",
+"179bc466efcb6d1e1a81c43f551e1627c507819a53911a6cbe9c8ffb579c9381"
+],
+"kit/KdrumR_1-KdrumR.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/KdrumR/1-KdrumR.flac",
+"ec918700063b50eb3ab6b1e140b8fbccda8258c7d16653a65f49155ef3d046b5"
+],
+"kit/KdrumR_10-KdrumR.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/KdrumR/10-KdrumR.flac",
+"f5fcfaa4d8137a2ab7c98f8579bca473d19e0735338b1e1739ca75b567aaf887"
+],
+"kit/KdrumR_11-KdrumR.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/KdrumR/11-KdrumR.flac",
+"72d86bb44699409eceadecf9172d666f67f6ccd92105292e92591bf0cea5fa62"
+],
+"kit/KdrumR_12-KdrumR.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/KdrumR/12-KdrumR.flac",
+"fdf9fad46e39c22cc3c39eebd9c91c8b5256aa5cd66a6e3be58b729657587d03"
+],
+"kit/KdrumR_13-KdrumR.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/KdrumR/13-KdrumR.flac",
+"8ed71d28b84a973ec6e06e622cde0a2479e8f34210f59cde8b65dd10a2c68970"
+],
+"kit/KdrumR_14-KdrumR.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/KdrumR/14-KdrumR.flac",
+"93c2ec7342503a5e70aadc9a15eff9b952f5e5df5287a18f39b4aa021734ed81"
+],
+"kit/KdrumR_15-KdrumR.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/KdrumR/15-KdrumR.flac",
+"25b1b83ef9f3856b4c1937266414c1e1a0b3d3ec5e217d3cc92f0d92b44c8152"
+],
+"kit/KdrumR_16-KdrumR.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/KdrumR/16-KdrumR.flac",
+"136ac5c0190ed362bda1fef8f4554b119e805efb56d85599708e4da7d0fb180b"
+],
+"kit/KdrumR_17-KdrumR.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/KdrumR/17-KdrumR.flac",
+"730d1ef1d3f6449d7a50dbf320300004bff40c217465dc67beab64426257ba34"
+],
+"kit/KdrumR_18-KdrumR.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/KdrumR/18-KdrumR.flac",
+"03cf502cee4a3c6ce27959486c2ae4874cd79853c815056942183bbcea8c21ee"
+],
+"kit/KdrumR_19-KdrumR.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/KdrumR/19-KdrumR.flac",
+"c7bd6c92bda73f5e0424649660a0915391f9aa3e5437399a53e79af3dc1deaa5"
+],
+"kit/KdrumR_2-KdrumR.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/KdrumR/2-KdrumR.flac",
+"8971cb3e42118cc622f8d896f442398f02572e058007360892fac8f132315184"
+],
+"kit/KdrumR_20-KdrumR.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/KdrumR/20-KdrumR.flac",
+"50fdc635625c80c9d0fab32da487fbacd47c65d042457d2825e1d90222f2c677"
+],
+"kit/KdrumR_21-KdrumR.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/KdrumR/21-KdrumR.flac",
+"78bbf5d20a91cfb5837051158b517654101ff1f13c714acb80999a92454dc308"
+],
+"kit/KdrumR_22-KdrumR.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/KdrumR/22-KdrumR.flac",
+"20288301f5ca4669904551ec4dd283897acb87fa1fff92cdcb244e3d3f434dc2"
+],
+"kit/KdrumR_23-KdrumR.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/KdrumR/23-KdrumR.flac",
+"9bcf48227356039d03953019fc7d4718ead2b05930ee337bf86339d43b70ccb3"
+],
+"kit/KdrumR_24-KdrumR.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/KdrumR/24-KdrumR.flac",
+"52f2eb885e78754cc5b31ca273f814d62aa5467be6f2c4dd72d611090f72050e"
+],
+"kit/KdrumR_25-KdrumR.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/KdrumR/25-KdrumR.flac",
+"2108300ccb64fa08bfbe86c0fb6b1f2e7c873871b74df8062d2c423cfbeed5f1"
+],
+"kit/KdrumR_26-KdrumR.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/KdrumR/26-KdrumR.flac",
+"9df4b6357af99a2a2a5ce90909c133aae5b7491e9b9b03f2a7e9fe15f371f1bf"
+],
+"kit/KdrumR_3-KdrumR.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/KdrumR/3-KdrumR.flac",
+"36225de679a4a1ab9bce52e4f0495bf26c79272348b0fcb1f028e1d4b69a0cc6"
+],
+"kit/KdrumR_4-KdrumR.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/KdrumR/4-KdrumR.flac",
+"e9762721a20cab8577a9e6ddbd21ad5d140e5779490159b6a2bbafeb19478e29"
+],
+"kit/KdrumR_5-KdrumR.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/KdrumR/5-KdrumR.flac",
+"b5d70555f664096091dc70b1176f1b96a1411ed9dd808756b22200e00a21fb87"
+],
+"kit/KdrumR_6-KdrumR.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/KdrumR/6-KdrumR.flac",
+"7f5d3bb8be0b4363bf586cab98e82947caa280d1253ba5ecef21e6a8023b8d5f"
+],
+"kit/KdrumR_7-KdrumR.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/KdrumR/7-KdrumR.flac",
+"65e93fcc1ab2f9026c200b540e156daea537a4fd7ff9cdbd840cfb24e9a12eb4"
+],
+"kit/KdrumR_8-KdrumR.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/KdrumR/8-KdrumR.flac",
+"e701b78341c6b593e8e7142665934e7db268dece67da908414a1dbfaffc3b9bd"
+],
+"kit/KdrumR_9-KdrumR.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/KdrumR/9-KdrumR.flac",
+"b81ee87bad25ebaff637406b373f19f1064c1eb97d02118c6329598681f5f6ab"
+],
+"kit/RideRBell_1-RideRBell.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/RideRBell/1-RideRBell.flac",
+"dfd116661017a4a3029222acd983cfa0dbafab300db5b9ed7e9ee7683a6c5819"
+],
+"kit/RideRBell_2-RideRBell.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/RideRBell/2-RideRBell.flac",
+"9202bb503982a4b7cfdc1cbf5d5f171f127cb9be8096e84e26a9b7f873bfaa1b"
+],
+"kit/RideRBell_3-RideRBell.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/RideRBell/3-RideRBell.flac",
+"6ca73c8bbb383fb893916ae78301f61671afc35cfb4cd96e39c5087e0a12b53c"
+],
+"kit/RideRBell_4-RideRBell.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/RideRBell/4-RideRBell.flac",
+"4d8d8ab4680825a81ca345b107d7f6478da3e0a6854ee99dd0ff7197fd560dc8"
+],
+"kit/RideRBell_5-RideRBell.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/RideRBell/5-RideRBell.flac",
+"6cc8af4d19bba1cc7bcd3b088efce2db106dede16e6f0edf5b166fbd5be97a5b"
+],
+"kit/RideRBell_6-RideRBell.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/RideRBell/6-RideRBell.flac",
+"b559ddf96b8ec43e221c5201d948d52bdcba83e6a40746978cdb3465cc084126"
+],
+"kit/RideRBell_7-RideRBell.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/RideRBell/7-RideRBell.flac",
+"a55082d60f3458f3a522af41a84b1c366ae779a8a930596c4ef7b81901f456a0"
+],
+"kit/RideRBell_8-RideRBell.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/RideRBell/8-RideRBell.flac",
+"3b74147caed13f8b17d4f46b48ad9cb95a3e3509056f8577ee2749bd656ab346"
+],
+"kit/Snare1_1-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/1-Snare.flac",
+"7c80abde03accd77a4ba75205c5204fc5cc4ea296077e3b29ebd79cf307cf498"
+],
+"kit/Snare1_10-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/10-Snare.flac",
+"d8f62c0ca4d63b1966f58ae2a9e882bc85d879e5c17f5f8191d9c6b3237ddf19"
+],
+"kit/Snare1_11-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/11-Snare.flac",
+"45d2568c0f9423bdfa855968cf5bc48d379f21ef0651cf698267ead049a4ad85"
+],
+"kit/Snare1_12-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/12-Snare.flac",
+"8dee5fac144df78e0248d528420025227abfc8241b336e23dd4c6cc1a0c4af59"
+],
+"kit/Snare1_13-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/13-Snare.flac",
+"81ee3922623ce45134c1dc2fe9141f957340e6dba6d251bcaf2f19e53b3ad1e4"
+],
+"kit/Snare1_14-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/14-Snare.flac",
+"72c4c800b7f6361956c223f92da0c4134d6aa5ec86dfd76d66808e167e5d6d4a"
+],
+"kit/Snare1_15-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/15-Snare.flac",
+"7bef03a960507a1711ce7390c47279d0f7ef30ad20e877f044c1ede6b2b27589"
+],
+"kit/Snare1_16-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/16-Snare.flac",
+"ed7fd598bd7b96e7d9970e8a8fc2d9266caf5d1353f9d5d3ce452dd5b9d5c6f8"
+],
+"kit/Snare1_17-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/17-Snare.flac",
+"8100885cb1d9738846778842d296fda38d9bb2714c70effb50c4ca7cb5c8700b"
+],
+"kit/Snare1_18-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/18-Snare.flac",
+"18e4634033283dcd735dbfbee1aadc4f5dde711086f6463ff6db0a7f30acb355"
+],
+"kit/Snare1_19-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/19-Snare.flac",
+"c73f405fc620a0473aba130237b25e623e67cc08d74e0ab9f2ab8ba410b1a456"
+],
+"kit/Snare1_2-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/2-Snare.flac",
+"cba65c6d985bfb70ee3355c79da031f97b98faa23d2597358af3715425335a15"
+],
+"kit/Snare1_20-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/20-Snare.flac",
+"8237213cadd8084901489612e4c5f5ae2aee44432cf1d7f54b8ec91f001e18af"
+],
+"kit/Snare1_21-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/21-Snare.flac",
+"cfbed0b2f216c75bb7e2c08aab03ae51ef1b096c1b37dd2ce1b0213e3058f521"
+],
+"kit/Snare1_22-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/22-Snare.flac",
+"0168bca08520bef3038998b349a10e2f493eb2228c8b4cffaa34e01a18ecf5bf"
+],
+"kit/Snare1_23-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/23-Snare.flac",
+"f41344b6a0edfb4a401ff8071b92c379482a01910569ae75f5b39b043310e427"
+],
+"kit/Snare1_24-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/24-Snare.flac",
+"19af1b50704b3d43c106567bb2ba17df477adacead9a950129e6236f6e46b3e4"
+],
+"kit/Snare1_25-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/25-Snare.flac",
+"4ea47273b9c18e054ba4122cd2c5043312cd6be861f64295ed0164962c2b393f"
+],
+"kit/Snare1_26-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/26-Snare.flac",
+"0384801e1b94459dc66cbdd2972781d1c290322fbdd5b9c8e9d3a9176ec9b2be"
+],
+"kit/Snare1_27-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/27-Snare.flac",
+"ccc26f3cb299007abb401fe826b7d38cae029ebe83816491321cf179dc384529"
+],
+"kit/Snare1_28-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/28-Snare.flac",
+"cd31096a604595915c302e746c5510a08b2250240ff3289d4f5f8964232e62a7"
+],
+"kit/Snare1_29-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/29-Snare.flac",
+"5654cf5b3d960168801e77106e28ee10906aa1f29f207fc0c16e320cf03cea7b"
+],
+"kit/Snare1_3-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/3-Snare.flac",
+"0eb3e88008e91ccb3e0bdd9777d369158cf033a31c339113d298e594349b04d9"
+],
+"kit/Snare1_30-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/30-Snare.flac",
+"fb17772167abbb6bb49fc205d71b7ba58abcd672844c0c49f8d3be55b83d4bbf"
+],
+"kit/Snare1_31-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/31-Snare.flac",
+"59f66ee0abc9c5ef33d8efe28e32ede9af2473d6a1532197296acf3d4b924fd4"
+],
+"kit/Snare1_32-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/32-Snare.flac",
+"4dc79215438386f7087eab63776a636f88d757803e608b8953b497c81814131a"
+],
+"kit/Snare1_33-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/33-Snare.flac",
+"ca7fc4322bef06901c7e3145faf79fbc4041ec1c3d46642b0dab62c107096f8a"
+],
+"kit/Snare1_34-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/34-Snare.flac",
+"a6eb3c5b71b88e025e3bd3095e97180bb77d01a2e350d32c77e300bb270c89ea"
+],
+"kit/Snare1_35-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/35-Snare.flac",
+"c1309e82e0f16809ce2dca2970bb4e197b534ac97a2c963b2b92b5ee3939a2d5"
+],
+"kit/Snare1_36-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/36-Snare.flac",
+"8e30c30513529059042f9908882a6f88fddf40b6853fb94b4866cdac023ec2b2"
+],
+"kit/Snare1_37-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/37-Snare.flac",
+"a8093d403e1c829a9f975a4fcb8764be0c7af42845a5bb131c65239f1d977bd8"
+],
+"kit/Snare1_38-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/38-Snare.flac",
+"56283032b610950e69d7c7484c1286955c95da10357632c0c71e74f0d2e7d40e"
+],
+"kit/Snare1_39-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/39-Snare.flac",
+"7aef4bd065766de37d5b0cde2b947029e3de0988cdd8cb3f32a24d56c564eac0"
+],
+"kit/Snare1_4-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/4-Snare.flac",
+"2e886e1c19d7bbd4fe9a87b674f9fa5d53a97ae3236eb20b055f97949d334491"
+],
+"kit/Snare1_40-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/40-Snare.flac",
+"a41411d99bf337b7aab3583e0c71ae976c130f1ff68706a5aaa1fce053f36f47"
+],
+"kit/Snare1_41-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/41-Snare.flac",
+"f2f829cf970754be0a0a16f9fba8a5016a2ccf049b12c75c1ed028026ab79d32"
+],
+"kit/Snare1_42-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/42-Snare.flac",
+"093ecb3139d52e9a7003c4bdc65beb3d6eda2cbf8fcbc3ba6fd50f41905a0e17"
+],
+"kit/Snare1_43-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/43-Snare.flac",
+"c4b505ae9818bae519c169edf8c70b4cfce2ac3c49787afc60174ac6124b0af3"
+],
+"kit/Snare1_44-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/44-Snare.flac",
+"f1018b69c5411cc535a7fca28b88a96208f64a775a0207403a8e1f336ac97ee7"
+],
+"kit/Snare1_45-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/45-Snare.flac",
+"b6bdd71ca561a866b6dffdd5d72e843c409ca69f7abf3ecc34b6b42de6e23d44"
+],
+"kit/Snare1_46-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/46-Snare.flac",
+"a7e960f1753797fcc4055bf6df73ff9d2f60cb7a73431768201ccc9d2d8adff7"
+],
+"kit/Snare1_47-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/47-Snare.flac",
+"36d0858cb68f6b32693cdfdac5e7a69b194eb3fb84b24f72e243289f52c7566b"
+],
+"kit/Snare1_48-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/48-Snare.flac",
+"6f1a91bb1b3d27a20d318a02bafb0ea0c59c13119e4814b79d1a850eb58372c5"
+],
+"kit/Snare1_49-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/49-Snare.flac",
+"d34a92bf0717799994e726c629135fd29fe8f5db0427d5937279c646d5fc1309"
+],
+"kit/Snare1_5-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/5-Snare.flac",
+"516a5fc91c0de8fb22412bddfc0ca873482efdbc3e8150897fcbf31b1d062b01"
+],
+"kit/Snare1_50-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/50-Snare.flac",
+"d8a77b840c66832955ab6a6f3031375f205743916fe0b38747cc1db65f3374b8"
+],
+"kit/Snare1_51-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/51-Snare.flac",
+"045f24c5d813094f1cdf01ba0476dfce212150773895775cb600ed69c3f9e550"
+],
+"kit/Snare1_52-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/52-Snare.flac",
+"ae442b191310dbda4d05b15afc450bfb8e9fdc8a18b392a6e5b993c42f25313b"
+],
+"kit/Snare1_53-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/53-Snare.flac",
+"6f35950996056415c7eb651e9dbf30bd603fe558a9c015aa8c52b0e49553d957"
+],
+"kit/Snare1_54-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/54-Snare.flac",
+"1c03bc2920107535dccd49998b665d536c297bc0f08e62fb2e03e143ffbdf901"
+],
+"kit/Snare1_55-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/55-Snare.flac",
+"fc61d402e6144c4114e918b1d2bd1814c34a0680442cc07e5a406e0d4afdd6cc"
+],
+"kit/Snare1_56-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/56-Snare.flac",
+"82ddbadc3bd98061164c58b29055a27b77b960ada726bea4273055e0b6cd6d55"
+],
+"kit/Snare1_6-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/6-Snare.flac",
+"ea2ea69bda9bc8c0e89f802e73d839231316221842896f6c9de685d53a1b4365"
+],
+"kit/Snare1_7-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/7-Snare.flac",
+"8b5eb5adc506da113469d96f42a4edc2ccfb7771ca41b8402d0aa4eda390691b"
+],
+"kit/Snare1_8-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/8-Snare.flac",
+"9eb74a79f3b551a796fc284ac9195bd997126b7e6e7e0988e130d267a26cd18f"
+],
+"kit/Snare1_9-Snare.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Snare1/9-Snare.flac",
+"9a0511c386764cfb6b71683706b518c4eedb5a5ebc24921a0addec52a592c261"
+],
+"kit/Tom2_1-Tom2.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Tom2/1-Tom2.flac",
+"753b2a00cec08484e4491a98b98da47f9aeb679c01997cd76a6e2cca42c0a0e0"
+],
+"kit/Tom2_10-Tom2.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Tom2/10-Tom2.flac",
+"35570acad2370f81624527fd02abfdb81402525657d9556206b6ddc0c940364b"
+],
+"kit/Tom2_11-Tom2.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Tom2/11-Tom2.flac",
+"f0969ed9340da6e113cf6e009df9cd3ed91094f1a80c720615a8d9a208d72cc9"
+],
+"kit/Tom2_12-Tom2.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Tom2/12-Tom2.flac",
+"5e21b39173a35cc98da0ec081f9c22359932ff8bcc118f097266e57c0c22359f"
+],
+"kit/Tom2_13-Tom2.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Tom2/13-Tom2.flac",
+"d699f7f854c8731119f75eb80a80439ad40570b4c74e2d4bf87d5fe8fd599191"
+],
+"kit/Tom2_2-Tom2.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Tom2/2-Tom2.flac",
+"8b8a52df22cf3b0c3294310bc2e79bc1054b2ac1de3506d84513f0803eefa2c1"
+],
+"kit/Tom2_3-Tom2.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Tom2/3-Tom2.flac",
+"5ff1d33f9baaa1a6edc23d97418cd3324d20519a08f119e5a799efd2c5490f09"
+],
+"kit/Tom2_4-Tom2.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Tom2/4-Tom2.flac",
+"4dc3c24bf527b268d7c216a797806f04d99f1c714b9848d71051dfd6f80c14a2"
+],
+"kit/Tom2_5-Tom2.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Tom2/5-Tom2.flac",
+"fa2cd312692917d5fdf99067b5ebc014a18c91a90ca372f6ece73b07df8e2289"
+],
+"kit/Tom2_6-Tom2.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Tom2/6-Tom2.flac",
+"9b6805f4b1d6102d50571e1da93e4f8d437fe974d9ff8f7f22200d8a881020cd"
+],
+"kit/Tom2_7-Tom2.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Tom2/7-Tom2.flac",
+"13d2b892acaf01c597474ccaa59cae6f69b370b122e57b50218f3a5f91d30870"
+],
+"kit/Tom2_8-Tom2.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Tom2/8-Tom2.flac",
+"d08ecc90d2ae977979344435de04e6a1a478db89e679a871dca832a4a01b10f6"
+],
+"kit/Tom2_9-Tom2.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Tom2/9-Tom2.flac",
+"f33ad3af9a0369869e5dc02bc18ec8bbaa3aa847acca2f15c269be04ba9ba15d"
+],
+"kit/Tom4_1-Tom4.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Tom4/1-Tom4.flac",
+"1057a49f91e4b4f6c2fa1062fa6118f799073d709dc78ab052b08d022e102e9f"
+],
+"kit/Tom4_10-Tom4.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Tom4/10-Tom4.flac",
+"2232daab2a09a948cb67cb101fb1697854f8586862c5b8ec863a1e46868ee813"
+],
+"kit/Tom4_11-Tom4.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Tom4/11-Tom4.flac",
+"499595cb4fbc7a8d954bd3d3222e836c596c6182f042c399cbbe7c53d3c04e79"
+],
+"kit/Tom4_12-Tom4.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Tom4/12-Tom4.flac",
+"cce8ac02d70cbf84d8648e79d97042749685d4b8e80be624891fa4340341bdf1"
+],
+"kit/Tom4_13-Tom4.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Tom4/13-Tom4.flac",
+"affbbfda327215720b0f58068113b52a493a5f570db18c0b455770f42632ac6e"
+],
+"kit/Tom4_14-Tom4.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Tom4/14-Tom4.flac",
+"bbf7e91ec0495d94cb46f924fc515906677bc724344747cc1d12b3e6b6c52618"
+],
+"kit/Tom4_15-Tom4.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Tom4/15-Tom4.flac",
+"42f81b97cec943c811ffd77d7ad1355120903e44e57ee8888b4920c92dbe1502"
+],
+"kit/Tom4_16-Tom4.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Tom4/16-Tom4.flac",
+"0d67155d51b40e5603310dd41dc0545bbb70e9780f569cd13adcd5512efc987e"
+],
+"kit/Tom4_17-Tom4.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Tom4/17-Tom4.flac",
+"eafd97f13caf03c8520781648eae73abb023541e228e3b1afa2d8a29f9e666b5"
+],
+"kit/Tom4_18-Tom4.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Tom4/18-Tom4.flac",
+"2b0862fce2a968de037cd38aa2e3871e67f8a374a815de4fce2fc866181fbf37"
+],
+"kit/Tom4_19-Tom4.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Tom4/19-Tom4.flac",
+"c1e75505e6c59087aaaecdd41aae33b31c47be43912b054013a8b67f99e3c0ca"
+],
+"kit/Tom4_2-Tom4.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Tom4/2-Tom4.flac",
+"af72e9102ed7e623787d3f18e7c1d47a9b8fe7fa09b29ccb30f207ccc8113f34"
+],
+"kit/Tom4_20-Tom4.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Tom4/20-Tom4.flac",
+"72d9272ae2ae859e82ae4176fa10014955f980861434a5f7f61936c57c9a3318"
+],
+"kit/Tom4_3-Tom4.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Tom4/3-Tom4.flac",
+"70ee79b02f407448af5534d81bce37d8c6c60d4c169eac01529ab3c459e9113d"
+],
+"kit/Tom4_4-Tom4.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Tom4/4-Tom4.flac",
+"1d5fd2162d964abf0e92477ade3b0c7eaaf53b4eb9106baae264aaa3bafc7d53"
+],
+"kit/Tom4_5-Tom4.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Tom4/5-Tom4.flac",
+"a3383a899ae61d3936d7a9ed07a2910c7f83d8a9af5f507693794d21d43ea387"
+],
+"kit/Tom4_6-Tom4.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Tom4/6-Tom4.flac",
+"38918b5a337928f4639e59434edf520af1d6f9997ff6e2bfca77151e65977355"
+],
+"kit/Tom4_7-Tom4.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Tom4/7-Tom4.flac",
+"623468a1729319184eed110e06dd418d147a73ab1de12e8de771064aec72f83e"
+],
+"kit/Tom4_8-Tom4.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Tom4/8-Tom4.flac",
+"e667f60c115a4abdf01dcd20d9da61fca829614bd7cb4635fff84e68f55097bd"
+],
+"kit/Tom4_9-Tom4.flac": [
+"https://raw.githubusercontent.com/freepats/muldjordkit/719fe72bc6693b94f1229674e202881145ab44ed/samples/Tom4/9-Tom4.flac",
+"9d170289170e15308424bc82b5c6da191a5c41df8cc9eb5de5b3637681938cd3"
+]
+}
