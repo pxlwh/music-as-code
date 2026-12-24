@@ -80,6 +80,7 @@ Each spelling was sung in six takes at 172 BPM, half time. A speech recognizer l
 | i'm still **here** | `s t ih l hh iy r` | **1.0** | right, with the best of 12 takes |
 
 - "Say it" needed only the y.
+- "You're still here" went from .60 to 1.0, best of 12 takes, with `y uh r` in place of the dictionary's `y ao r`. Say the word at normal speed and spell that.
 - "Typing" needed the silence, the puff and a short first syllable together. With the same spelling and a long first syllable it scored .76.
 - "Up" got better with a gap before it, so the l of "still" could not run into it, and a tiny vowel after the p to carry the burst. It never became dependable. Changing the word fixed it at once.
 
