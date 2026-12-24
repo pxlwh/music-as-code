@@ -28,6 +28,8 @@ Small discoveries that fixed something at once. One entry each: what was wrong, 
 
 **Two songs can share one clock.** 2026_12_23, TXTING. Drums at 172 and a slow piano at 86 are the same grid, so a fast song can have a slow one inside it. She sings with the slow one.
 
+**Quiet lines need their own fader.** 2026_12_23, TXTING. The mixer sets each part by its loudest three seconds. Turn down some lines inside a part and the whole part comes back up, so nothing seems to change. Change the part's level in `SET`, or give those lines their own part.
+
 ## Rendering
 
 **Time it before speeding it up.** 2026_12_23. The instruments looked like the slow part of a render and took 30 seconds. The mixer was doing its parts one at a time. Three at a time cut a full render from 3:50 to 2:00, with an identical file.
