@@ -4,6 +4,12 @@ Small discoveries that fixed something at once. One entry each: what was wrong, 
 
 ## Words
 
+**Cut "it" short or it becomes "sing".** 2026_12_23, TXTING. Over the full mix "say it, say it" was heard as "sing it, sing in it". Holding "say" longer and "it" for half as long, with a moment of silence before each t, made it right in all five places it was tried. The gap is what the ear hears as a t.
+
+**Choose takes over the music, not over noise.** 2026_12_23, TXTING. Takes that were perfect alone and under noise still vanished in the mix. Listening to each take over the drums and bass of its own bar picked different ones, and they held up.
+
+**A small word can start before the bar.** 2026_12_23, TXTING. "My three little dots" was mush with "my" on the beat. Moving "my" just ahead of it put "three" on the beat, and the whole line came through.
+
 **"You're" is "yuhr".** 2026_12_23, TXTING. "You're still here" kept losing its last word. Spelled `y uh r` instead of the dictionary's `y ao r`, every word was heard, even under noise. The way people say a word beats the way it is written.
 
 **Change the word, not the singer.** 2026_12_23, TXTING. "I'm still up" was heard as "I'm still", "still young" and "still a pup" through dozens of spellings. "I'm still here" was right straight away. It ends on an open sound, so she can hold it.
