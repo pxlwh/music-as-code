@@ -4,6 +4,10 @@ Small discoveries that fixed something at once. One entry each: what was wrong, 
 
 ## Words
 
+**An English voice can sing Japanese.** 2026_12_23, KITSUNE. Japanese has five vowels and mostly one consonant before each, and English already has nearly all of those sounds. Spelling romaji with them (`ts` as `t s`, `f` as `hh`, `o` as `ow`) gave lines a Japanese speech recognizer wrote down correctly, with no new recordings. The particle written "wo" has to be spelled "o".
+
+**Echoes blur short calls.** 2026_12_23, KITSUNE. The hide and seek lines were lost under their own repeats six steps later. Two quiet copies, very close behind, kept the space and gave the words back.
+
 **Cut "it" short or it becomes "sing".** 2026_12_23, TXTING. Over the full mix "say it, say it" was heard as "sing it, sing in it". Holding "say" longer and "it" for half as long, with a moment of silence before each t, made it right in all five places it was tried. The gap is what the ear hears as a t.
 
 **Choose takes over the music, not over noise.** 2026_12_23, TXTING. Takes that were perfect alone and under noise still vanished in the mix. Listening to each take over the drums and bass of its own bar picked different ones, and they held up.
@@ -23,6 +27,8 @@ Small discoveries that fixed something at once. One entry each: what was wrong, 
 **Listen for the exact word.** 2026_12_23, TXTING. Picking takes by how close the whole line was kept choosing "I'm still uh". Requiring the last word to be there fixed the choice.
 
 ## Sound
+
+**A pipe needs one breath for the whole phrase.** 2026_12_23, KITSUNE. A reed pipe sounded electronic because every note started again and then stood still. Making the phrase in one go fixed it: the pitch slides between notes, each overtone wavers by itself, and the air is heard. See `breath` in `KITSUNE/Source/shrine.py`.
 
 **Thin bass is a hole at 90 to 160 Hz.** 2026_12_22, DIE CAST. The sub was loud and the buzz was loud, with nothing between them. Filling that band is what makes a bass meaty. It is the `body` setting on a mixer `Track`.
 

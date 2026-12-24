@@ -1,0 +1,40 @@
+{
+ "ja": {
+  "cry": 5,
+  "kon": 3,
+  "gate": 6,
+  "go": 5,
+  "home": 3,
+  "gone": 3,
+  "play": 0,
+  "dawn": 5,
+  "ready": 2,
+  "name": 3,
+  "come": 6,
+  "lost": 1,
+  "back": 2,
+  "hand": 0,
+  "fox": 3,
+  "notyet": 4,
+  "ever": 1
+ },
+ "en": {
+  "cry": 5,
+  "kon": 3,
+  "gate": 5,
+  "go": 0,
+  "home": 3,
+  "gone": 3,
+  "play": 1,
+  "dawn": 7,
+  "notyet": 6,
+  "ever": 1,
+  "come": 7,
+  "name": 5,
+  "back": 5,
+  "lost": 3,
+  "fox": 2,
+  "hand": 0,
+  "ready": 2
+ }
+}
