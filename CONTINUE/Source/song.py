@@ -26,8 +26,15 @@ low = lambda c: POWER[c][0]; fade = lambda b, lo, hi: float(np.clip((b - lo) / (
 PUNK = dict(glide=.05, scoop=2.2, vib=.25, breath=.8, flat=.4, bright=2.4)
 SOFT = dict(**PUNK, clear=.8, growl=.16)
 FULL = dict(**PUNK, clear=.95, growl=.4)
+import json; PICKS = json.loads((Path(__file__).resolve().parent / "takes.json").read_text())      # which of many takes the private singer uses for each line
+NEW = dict(sung=True, crisp=.6, mouth=dict(tight=.8, wide=0., sharp=0.))
+def cap(x):
+    """No t or k louder than the vowels: turn down the few milliseconds that spike."""
+    from scipy.ndimage import maximum_filter1d, uniform_filter1d; e = maximum_filter1d(abs(hp(x, 2800, 2)), 145); v = np.sqrt((x[abs(x) > .02] ** 2).mean()); return x * uniform_filter1d(np.minimum(1, 2.2 * v / np.maximum(e, 1e-6)), 97).astype("f4")
+ENDS = {"you can block the rest": "y uw k ae n b l aa k dh ah r eh s t hh", "when you win i go dark": "w eh n y uw w ih n ay g ow d aa r pau k hh", "get back up": "g eh t b ae k ah pau p hh", "let me keep this spark": "l eh t m iy k iy p dh ih s s p aa r pau k"}      # spelled by hand, with a gap and a puff of air so the last letter is heard
+def pick(text, ev): return PICKS.get(f"{text}|{ev}", PICKS.get(text, 0))
 @lru_cache(None)
-def line(text, ev, **k): return sing(text, [(a * U + 1., m, d * U * .97) for a, m, d in ev], **k)
+def line(text, ev, **k): t, x = sing(text, [(a * U + 1., m, d * U * .97) for a, m, d in ev], spell=ENDS.get(text), **{**k, **NEW, "other": pick(text, ev)}); return t, cap(x)
 def soft(x): h = hp(x, 1800, 2); top = 2.2 * h[abs(h) > 1e-4].std(); return (x - h + top * np.tanh(h / top)).astype("f4")      # a wide open vowel spikes; the consonants stay
 def third(c, m): return max(t + o for t in VOICING[c][1] for o in (-12, 0, 12) if 3 <= m - t - o <= 9)
 CUT = [(2, 1, "stutter", .5), (6, 2, "stutter", 1 / 3), (13, 1, "stutter", .5), (20, 2, "stutter", .5), (29, 1, "stutter", .5), (30, 2, "stutter", .25)]      # she and the guitar are cut in the same places      # she and the guitar are cut in the same places

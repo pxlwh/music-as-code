@@ -35,8 +35,10 @@ sec = lambda bar, step=0.: (bar * 16 + step) * U
 
 
 # ---- the girl
+import json; PICKS = json.loads((Path(__file__).resolve().parent / "takes.json").read_text())      # which of many takes the private singer uses for each line
 @lru_cache(None)
 def line(text, notes, up=0, **k):
+    k = {**dict(sung=True), **PICKS.get(f"{text}|{up}", {}), **dict(crisp=.6, clear=.6), **k}
     k.setdefault("bright", 1.5); return sing(text, [(a * U + 1., m + up, d * U * .97) for a, m, d in notes], **k)
 key = lambda l: (l[0], tuple(l[1]))
 def third(b, m):

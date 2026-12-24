@@ -25,8 +25,20 @@ root = lambda b: CH[prog(b)][0]; tones = lambda b: CH[prog(b)][1]
 # ---- the fox
 RAP = dict(glide=.07, scoop=.4, vib=.12, talk=.8, flat=.2, bright=2.1, clear=.5)
 CHOP = dict(glide=.04, scoop=.4, vib=.12, talk=2.2, flat=.3, bright=1.7)           # the cut up voice in the drops
+import json; PICKS = json.loads((Path(__file__).resolve().parent / "takes.json").read_text())      # which of many takes the private singer uses for each line
+NEW = dict(sung=True, crisp=.6, clear=.6, mouth=dict(tight=.8, wide=0., sharp=0.))
+ROOTS = ["r uw t pau ae k s eh s", "r uw t ae k s eh s", "r uw d ae k s eh s", "r uw pau t ae k s eh s", "r uh t pau ae k s eh s"]
+def cap(x):
+    """No t or k louder than the vowels: turn down the few milliseconds that spike."""
+    from scipy.ndimage import maximum_filter1d, uniform_filter1d; e = maximum_filter1d(abs(hp(x, 2800, 2)), 145); v = np.sqrt((x[abs(x) > .02] ** 2).mean()); return x * uniform_filter1d(np.minimum(1, 2.2 * v / np.maximum(e, 1e-6)), 97).astype("f4")
+ENDS = {"one click and the whole thing crashes": ("w ah n k l ih k ae n d dh ah hh ow l th ih ng k r ae sh ih z s", 4.)}
+def hiss(x, a, db):
+    """Lift the s that ends a line, only where it is hiss and no vowel. a: where the last syllable starts."""
+    from scipy.ndimage import uniform_filter1d; h = uniform_filter1d(hp(x, 4000, 2) ** 2, 960); w = uniform_filter1d(x ** 2, 960) + 1e-9; on = ease((h / w - .35) / .25) * (np.arange(len(x)) > a + 4800); return (x * 10 ** (db * uniform_filter1d(on, 960) / 20)).astype("f4")
 @lru_cache(None)
-def line(text, flow, spell=None, **k): return sing(text, [(a * U + 1., m, d * U * .96) for a, m, d in notes(flow)], spell=spell, **k)
+def line(text, flow, spell=None, **k):
+    o = PICKS.get(f"{text}|{flow}", 0); o, w = o if isinstance(o, list) else (o, 0); spell = spell.replace(ROOTS[0], ROOTS[w]) if spell else None
+    end = ENDS.get(text); spell = spell or (end and end[0]); t, x = sing(text, [(a * U + 1., m, d * U * .96) for a, m, d in notes(flow)], spell=spell, **{**k, **NEW, "other": o}); x = cap(x); return t, hiss(x, int((1 + notes(flow)[-1][0] * U - t) * S), end[1]) if end else x
 def crush(x, rate, bits): k = int(S / rate); return np.round(np.repeat(x[::k], k, 0)[:len(x)] * 2 ** bits) / 2 ** bits
 def girl():
     p = P("girl")

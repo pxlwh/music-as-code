@@ -25,8 +25,15 @@ fade = lambda b, lo, hi: float(np.clip((b - lo) / (hi - lo), 0, 1))
 # ---- her
 SOFT = dict(glide=.085, scoop=1.1, vib=.35, breath=1.4, flat=.2, bright=1.8, clear=.5)
 FULL = dict(glide=.07, scoop=1.4, vib=.4, breath=1.1, flat=.25, bright=1.9, clear=.45)
+import json; PICKS = json.loads((Path(__file__).resolve().parent / "takes.json").read_text())      # which of many takes the private singer uses for each line
+NEW = dict(sung=True, crisp=.6, clear=.6, mouth=dict(tight=.8, wide=0., sharp=0.))
+def cap(x):
+    """No t or k louder than the vowels: turn down the few milliseconds that spike."""
+    from scipy.ndimage import maximum_filter1d, uniform_filter1d; e = maximum_filter1d(abs(hp(x, 2800, 2)), 145); v = np.sqrt((x[abs(x) > .02] ** 2).mean()); return x * uniform_filter1d(np.minimum(1, 2.2 * v / np.maximum(e, 1e-6)), 97).astype("f4")
+ENDS = {"am i awake": "ae m ay ah w ey pau k hh", "i am awake": "ay ae m ah w ey k hh", "nothing here can break": "n ah th ih ng hh ih r k ae n b r ey pau k hh"}      # spelled by hand, with a gap and a puff of air so the last letter is heard
+def pick(text, ev): return PICKS.get(f"{text}|{ev}", PICKS.get(text, 0))
 @lru_cache(None)
-def line(text, ev, spell=None, **k): return sing(text, [(a * U + 1., m, d * U * .97) for a, m, d in ev], spell=spell, **k)
+def line(text, ev, spell=None, **k): t, x = sing(text, [(a * U + 1., m, d * U * .97) for a, m, d in ev], spell=spell or ENDS.get(text), **{**k, **NEW, "other": pick(text, ev)}); return t, cap(x)
 def crush(x, rate, bits): k = int(S / rate); return np.round(np.repeat(x[::k], k, 0)[:len(x)] * 2 ** bits) / 2 ** bits
 def third(b, m): return max(t + o for t in tones(b) for o in (-12, 0, 12) if 3 <= m - t - o <= 9)
 def girl(share=0, of=1):

@@ -40,7 +40,7 @@ def plan(ph, notes):
     T += [nxt + .02]; X += [ph[hi - 1][2]]; return np.maximum.accumulate(np.array(T) + 1e-6 * np.arange(len(T))), np.array(X)
 
 
-def sing(text, notes, head=1., glide=.012, breath=.5, vib=.25, cents=0., octave=0, rasp=0., seed=0, slow=1.5, bright=0.):
+def sing(text, notes, head=1., glide=.012, breath=.5, vib=.25, cents=0., octave=0, rasp=0., seed=0, slow=1.5, bright=0., **_):
     """notes: [(sec, midi, sec)] one per syllable. Returns (first second, mono)."""
     head *= 1.17; E, r, ph = speak(text, slow); T, X = plan(ph, notes); R = np.random.default_rng(seed + 7); t0 = T[0] - .02; n = int((T[-1] - t0 + .12) * S); t = np.arange(n) / S + t0
     m = np.full(n, float(notes[0][1])); ons = [q[0] for q in notes]
