@@ -4,6 +4,10 @@ Small discoveries that fixed something at once. One entry each: what was wrong, 
 
 ## Words
 
+**A last "p" should not be shut first.** 2026_12_24, dark beat sketches. The gap that helps a final "k" pop turned "one trip" into "one tree" and "get a cup" into "get a car". Leaving the gap out (`t r ih p`) gave the right words again.
+
+**Two vowels in a row need a glide.** 2026_12_24, IDOL sketch. "Blow a kiss" was heard as "block is" with every recording. Writing the small "w" that people say between "blow" and "a" (`b l ow w ah k ih s s`) made it read correctly at all three timings tried.
+
 **Spelled out letters need a gap before each one.** 2026_12_24, AFK sketch. "A F K" was heard as "ask" and "okay". Longer notes alone didn't fix it. A moment of silence before each letter, and one more between the "e" and the "f" of F, gave a take heard as "A F K" at three of the four tempos tried.
 
 **An English voice can sing Japanese.** 2026_12_23, KITSUNE. Japanese has five vowels and mostly one consonant before each, and English already has nearly all of those sounds. Spelling romaji with them (`ts` as `t s`, `f` as `hh`, `o` as `ow`) gave lines a Japanese speech recognizer wrote down correctly, with no new recordings. The particle written "wo" has to be spelled "o".
@@ -47,6 +51,12 @@ Small discoveries that fixed something at once. One entry each: what was wrong, 
 **Two songs can share one clock.** 2026_12_23, TXTING. Drums at 172 and a slow piano at 86 are the same grid, so a fast song can have a slow one inside it. She sings with the slow one.
 
 **Quiet lines need their own fader.** 2026_12_23, TXTING. The mixer sets each part by its loudest three seconds. Turn down some lines inside a part and the whole part comes back up, so nothing seems to change. Change the part's level in `SET`, or give those lines their own part.
+
+**Play the sound instead of singing its name.** 2026_12_24, DIZZY. "Bling" and "flash" sound awkward sung. A shutter, a cork, three tiny bells or a ringing phone in the same gap says it better, and it can be tuned to the chord.
+
+**A mushy line needs new words.** 2026_12_24, DIZZY. "Smile so bright it's blinding" stayed unclear through every spelling and take. "Baby now I'm flying" was clear on the first try. Open vowels and single consonants beat any amount of fixing.
+
+**A weak ending needs a short note.** 2026_12_24, DIZZY. "Lashes" held on its last note became "lasheys". Cut to a third of the length, with a duller vowel, it was right.
 
 ## Rendering
 

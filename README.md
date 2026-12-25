@@ -36,6 +36,7 @@ These songs were made by AI models writing code, directed by pax, who chose the 
 | [HENSHIN / MOTTO](HENSHIN-MOTTO) | 2:54, 3:04 | Metal in Japanese and English |
 | [AFK](AFK) | 2:42 | Hyperpop, trap, club |
 | [NOT MAD](NOT%20MAD) | 2:42 | Breakcore, hyperpop |
+| [DIZZY](DIZZY) | 2:54 | Dark hyperpop, trap |
 
 Each folder also has a spectrogram of every track.
 
@@ -52,12 +53,12 @@ The first command renders the song and the second masters it. The FLACs and spec
 
 - SOLSTICE was written for the engine from the start. Run `python SOLSTICE/Source/song.py`, which does both steps into `SOLSTICE/Source/build`.
 - DIE CAST and FIRST LIGHT work the same way, for example `python "DIE CAST/Source/song.py"`.
-- So do BABY BLUESCREEN, ROOT ACCESS, SAFE MODE, CONTINUE?, HOT PINK KNIFE, BITE, TXTING, KITSUNE, HENSHIN / MOTTO (`henshin.py` and `motto.py`), AFK and NOT MAD, but the released songs are sung by Nori, whose voice is private and not in this repo. The source sings the same notes and words with a stand-in robot voice made from Flite (see below).
+- So do BABY BLUESCREEN, ROOT ACCESS, SAFE MODE, CONTINUE?, HOT PINK KNIFE, BITE, TXTING, KITSUNE, HENSHIN / MOTTO (`henshin.py` and `motto.py`), AFK, NOT MAD and DIZZY, but the released songs are sung by Nori, whose voice is private and not in this repo. The source sings the same notes and words with a stand-in robot voice made from Flite (see below).
 - FIREFLY / WILDFIRE and LIMINAL / SUBLIMINAL render with the `render.sh` in their own folder. `python LIMINAL-SUBLIMINAL/Source/library.py` also turns the five instruments made for that EP into sampler files (SFZ and WAV).
 - UPLINK / DOWNLINK was rewritten for the engine, so use `engine/render.py` in place of `engine/port.py`.
 - PERIHELION / APHELION has no `Remake`. The engine's synths and drums came from it, so run `render.sh` in its `Source` folder.
 
-The voices in overclock, BABY BLUESCREEN, ROOT ACCESS, SAFE MODE, CONTINUE?, HOT PINK KNIFE, BITE, TXTING, KITSUNE, HENSHIN / MOTTO, AFK and NOT MAD need Flite. All but overclock use the `flite` command. overclock takes either the `flite` command (for all of them, set `FLITE` to its path if it isn't installed) or an FFmpeg built with libflite.
+The voices in overclock, BABY BLUESCREEN, ROOT ACCESS, SAFE MODE, CONTINUE?, HOT PINK KNIFE, BITE, TXTING, KITSUNE, HENSHIN / MOTTO, AFK, NOT MAD and DIZZY need Flite. All but overclock use the `flite` command. overclock takes either the `flite` command (for all of them, set `FLITE` to its path if it isn't installed) or an FFmpeg built with libflite.
 
 To render a first version, go into its `Source` folder and run `render.sh` for DISSOCIATION / DISINTEGRATION and HALATION, `finish.sh` for the other EPs, or `make` for no_carrier and overclock. That version of overclock needs the FFmpeg with libflite.
 
