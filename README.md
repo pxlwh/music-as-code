@@ -1,6 +1,6 @@
 # music-as-code
 
-Songs written as code. Each folder is one release. `Source` holds the score, the arrangement and the first version's sounds. `Remake/song.py` plays that score on a shared engine, which makes the version released here. Every sound is synthesized, with no recorded samples, except in HENSHIN / MOTTO, which plays real guitar strings and drums, and NOT MAD, which plays a real snare (see [Recordings](#recordings)). Some newer instruments are synthesized from measurements of real ones, taken from [VSCO 2 CE](https://github.com/sgossner/VSCO-2-CE) (public domain) and the [University of Iowa Musical Instrument Samples](https://theremin.music.uiowa.edu/MIS.html). The spoken lines in overclock come from a speech synthesizer.
+Songs written as code. Each folder is one release. `Source` holds the score, the arrangement and the first version's sounds. `Remake/song.py` plays that score on a shared engine, which makes the version released here. Every sound is synthesized, with no recorded samples, except in HENSHIN / MOTTO and 殺生石, which play real guitar strings and drums, and NOT MAD, which plays a real snare (see [Recordings](#recordings)). Some newer instruments are synthesized from measurements of real ones, taken from [VSCO 2 CE](https://github.com/sgossner/VSCO-2-CE) (public domain) and the [University of Iowa Musical Instrument Samples](https://theremin.music.uiowa.edu/MIS.html). The spoken lines in overclock come from a speech synthesizer.
 
 **Listen on SoundCloud:** [pxlwh](https://soundcloud.com/pxlwh) for pax's songs, [noriai](https://soundcloud.com/noriai) for the ones Nori sings.
 
@@ -37,6 +37,8 @@ These songs were made by AI models writing code, directed by pax, who chose the 
 | [AFK](AFK) | 2:42 | Hyperpop, trap, club |
 | [NOT MAD](NOT%20MAD) | 2:42 | Breakcore, hyperpop |
 | [DIZZY](DIZZY) | 2:54 | Dark hyperpop, trap |
+| [殺生石](SESSHOSEKI) | 3:02, 3:18, 3:19, 3:02, 4:52 | Japanese speed metal |
+| [I, MY, 내 거](I-MY-NAE-KKEO) | 2:43 | K-pop, in Korean and English |
 
 Each folder also has a spectrogram of every track.
 
@@ -53,20 +55,20 @@ The first command renders the song and the second masters it. The FLACs and spec
 
 - SOLSTICE was written for the engine from the start. Run `python SOLSTICE/Source/song.py`, which does both steps into `SOLSTICE/Source/build`.
 - DIE CAST and FIRST LIGHT work the same way, for example `python "DIE CAST/Source/song.py"`.
-- So do BABY BLUESCREEN, ROOT ACCESS, SAFE MODE, CONTINUE?, HOT PINK KNIFE, BITE, TXTING, KITSUNE, HENSHIN / MOTTO (`henshin.py` and `motto.py`), AFK, NOT MAD and DIZZY, but the released songs are sung by Nori, whose voice is private and not in this repo. The source sings the same notes and words with a stand-in robot voice made from Flite (see below).
+- So do BABY BLUESCREEN, ROOT ACCESS, SAFE MODE, CONTINUE?, HOT PINK KNIFE, BITE, TXTING, KITSUNE, HENSHIN / MOTTO (`henshin.py` and `motto.py`), AFK, NOT MAD, DIZZY, 殺生石 (`muteki.py`, `urusai.py`, `nisemono.py`, `tomaranai.py` and `arashi.py`) and I, MY, 내 거, but the released songs are sung by Nori, whose voice is private and not in this repo. The source sings the same notes and words with a stand-in robot voice made from Flite (see below).
 - FIREFLY / WILDFIRE and LIMINAL / SUBLIMINAL render with the `render.sh` in their own folder. `python LIMINAL-SUBLIMINAL/Source/library.py` also turns the five instruments made for that EP into sampler files (SFZ and WAV).
 - UPLINK / DOWNLINK was rewritten for the engine, so use `engine/render.py` in place of `engine/port.py`.
 - PERIHELION / APHELION has no `Remake`. The engine's synths and drums came from it, so run `render.sh` in its `Source` folder.
 
-The voices in overclock, BABY BLUESCREEN, ROOT ACCESS, SAFE MODE, CONTINUE?, HOT PINK KNIFE, BITE, TXTING, KITSUNE, HENSHIN / MOTTO, AFK, NOT MAD and DIZZY need Flite. All but overclock use the `flite` command. overclock takes either the `flite` command (for all of them, set `FLITE` to its path if it isn't installed) or an FFmpeg built with libflite.
+The voices in overclock, BABY BLUESCREEN, ROOT ACCESS, SAFE MODE, CONTINUE?, HOT PINK KNIFE, BITE, TXTING, KITSUNE, HENSHIN / MOTTO, AFK, NOT MAD, DIZZY, 殺生石 and I, MY, 내 거 need Flite. All but overclock use the `flite` command. overclock takes either the `flite` command (for all of them, set `FLITE` to its path if it isn't installed) or an FFmpeg built with libflite.
 
 To render a first version, go into its `Source` folder and run `render.sh` for DISSOCIATION / DISINTEGRATION and HALATION, `finish.sh` for the other EPs, or `make` for no_carrier and overclock. That version of overclock needs the FFmpeg with libflite.
 
 ## Recordings
 
-Two releases use recordings. They are not in this repo. `sounds.py` in the release's `Source` folder downloads them from their own pages the first time you render, and checks each file.
+Three releases use recordings. They are not in this repo. `sounds.py` in the release's `Source` folder downloads them from their own pages the first time you render, and checks each file.
 
-HENSHIN / MOTTO (240 MB):
+HENSHIN / MOTTO (240 MB) and 殺生石 (270 MB, the same recordings and more of the drum kit):
 
 - Guitar strings: [Electric Guitar FSBS direct](https://github.com/freepats/electric-guitar-FSBS-direct) by FreePats, CC0
 - Drums: [MuldjordKit](https://github.com/freepats/muldjordkit) by Lars Muldjord, FreePats version, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), equalized and driven here. Drum samples provided by [DrumGizmo.org](https://drumgizmo.org)
