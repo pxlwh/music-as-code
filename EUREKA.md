@@ -34,6 +34,8 @@ Small discoveries that fixed something at once. One entry each: what was wrong, 
 
 ## Sound
 
+**A scream needs somewhere to go at the end.** 2026_12_25, OMGLOLBRBTTYLGTG. Screams stopped like a switch, because the distortion flattens a voice's own fade. Dropping the pitch five semitones over the last moment, dulling it and fading it over .7 seconds, then a few quiet echoes, made it sound like running out of air. See `let_go` in its `song.py`.
+
 **In sub heavy trap, the sub is most of the song.** 2026_12_24, AFK sketch. Measured on 9 finished songs in the style: 25 to 60 Hz sits only 1.5 dB under the whole mix, and the next band up is 7 dB lower. Our first try had the sub 8 dB down. Boosting around 42 Hz, turning the bass up and dropping the added buzz put it in the same place.
 
 **Drop the beat, keep the singer.** 2026_12_24, AFK sketch. The same songs often take out the drums or the bass for a few bars while the voice carries on, so the return lands harder with nothing new added.
